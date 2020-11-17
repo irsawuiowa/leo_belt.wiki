@@ -8,3 +8,5 @@
     * Invited Danny, Tessa and my GitHub
     * Protected the three main branches
     * Going to commit real-sense code to that branch
+* WOOO! I've pushed the initial real-sense code to the respective branch. 
+    * I've tested it and one can clone the repository into a directory and run it immediately (as long as necessary dependencies are installed)
