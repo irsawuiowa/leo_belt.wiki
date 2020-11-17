@@ -10,3 +10,6 @@
     * Going to commit real-sense code to that branch
 * WOOO! I've pushed the initial real-sense code to the respective branch. 
     * I've tested it and one can clone the repository into a directory and run it immediately (as long as necessary dependencies are installed)
+* Created placeholder files in the Dropbox
+    * Things like setting up the pi, real-sense on windows, flashing the feather, etc.
+    * I'll add these to the TODO
