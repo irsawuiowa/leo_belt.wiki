@@ -13,3 +13,6 @@
 * Created placeholder files in the Dropbox
     * Things like setting up the pi, real-sense on windows, flashing the feather, etc.
     * I'll add these to the TODO
+
+# 11/17/2020
+* Added Dr. Russell and Dr. Braun to the GitHub repository
