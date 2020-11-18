@@ -8,3 +8,9 @@
 * Going forward
     * Tessa and Danny will start partner programming on the BLE functionality
     * We will check in Wednesday to see how everyone's progress is
+
+# Meeting Minutes
+## Lab 3 work
+### Attended by Dennis and Tessa
+* Got keypad and LCD working in unison
+* Need to display time using time.h library
