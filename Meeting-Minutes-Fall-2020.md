@@ -14,3 +14,4 @@
 ### Attended by Dennis and Tessa
 * Got keypad and LCD working in unison
 * Need to display time using time.h library
+    * Didn't end up using time.h.. Used timers and manual logic to calculate time 
