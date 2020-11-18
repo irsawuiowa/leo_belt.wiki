@@ -15,8 +15,8 @@
 * Need to display time using time.h library
     * Didn't end up using time.h.. Used timers and manual logic to calculate time 
 
-# General Meeting - 11/18/2020
-# Attended by Daniel, Tessa and Dennis
+## General Meeting - 11/18/2020
+### Attended by Daniel, Tessa and Dennis
 * Discussed a bit of lab 3 and did the mid-lab checkoff
 * We went over how to use the GitHub and make pull/branch requests
 * Went over wiki pages and how to use them
