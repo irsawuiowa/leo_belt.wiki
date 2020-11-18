@@ -9,9 +9,16 @@
     * Tessa and Danny will start partner programming on the BLE functionality
     * We will check in Wednesday to see how everyone's progress is
 
-# Meeting Minutes
-## Lab 3 work
+## Lab 3 work - 11/18/2020
 ### Attended by Dennis and Tessa
 * Got keypad and LCD working in unison
 * Need to display time using time.h library
     * Didn't end up using time.h.. Used timers and manual logic to calculate time 
+
+# General Meeting - 11/18/2020
+* Discussed a bit of lab 3 and did the mid-lab checkoff
+* We went over how to use the GitHub and make pull/branch requests
+* Went over wiki pages and how to use them
+
+* Daniel and Tessa are going to meet to discuss some BLE stuff
+* Dennis is going to try to get the image to be displayed as the data is being printed to the terminal
