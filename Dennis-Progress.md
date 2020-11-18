@@ -16,3 +16,6 @@
 
 # 11/17/2020
 * Added Dr. Russell and Dr. Braun to the GitHub repository
+
+# 11/18/2020
+* Walked Daniel and Tessa through the GitHub
