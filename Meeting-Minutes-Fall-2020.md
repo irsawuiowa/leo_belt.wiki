@@ -23,3 +23,6 @@
 
 * Daniel and Tessa are going to meet to discuss some BLE stuff
 * Dennis is going to try to get the image to be displayed as the data is being printed to the terminal
+
+## General Meeting - 11/22/2020
+* Discuss about meeting on Wednesday before Thanksgiving? Will anyone be available? Do we want to meet at a different time? 
