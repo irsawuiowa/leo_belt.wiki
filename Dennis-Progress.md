@@ -19,3 +19,13 @@
 
 # 11/18/2020
 * Walked Daniel and Tessa through the GitHub
+
+# 11/20/2020
+* Working on displaying camera image alongside terminal output
+    * Some weird build dependencies trying to use ImGui library with hello-realsense.
+    * Instead, I'm going to integrate my current code into the align-advanced project since it's already utilizing the ImGui library.
+    * Successfully displaying image while posting data in terminal. Still trying to segment image into 7 or 8 sections.
+* Displaying lines
+    * I've kind of got it working.. Using std::memset, which is actually changing the data in memory. It's fine if I just parse the depth data prior to changing it, but it's obviously not the best way to do it. That, and it causes the frame to flicker quite a bit. I'm going to leave the "drawLines()" function commented out, just incase we want to use it for debugging purposes. It seems the depth data is being read pretty accurately.
+    * I've made a post on the intel realsense community forums asking if other have tried doing the same thing with ImGui. I'll report back if anyone ever answers.
+
