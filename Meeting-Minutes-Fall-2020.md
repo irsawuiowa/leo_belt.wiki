@@ -25,4 +25,7 @@
 * Dennis is going to try to get the image to be displayed as the data is being printed to the terminal
 
 ## General Meeting - 11/22/2020
-* Discuss about meeting on Wednesday before Thanksgiving? Will anyone be available? Do we want to meet at a different time? 
+### Attended by Dennis, Tessa
+* Tessa out of town Wednesday 11/25, Dennis/Danny still meeting
+* Looked over Danny's Bluetooth research progress
+* Discussed not modifying Dennis' code, simply try to get feather and pi to communicate
