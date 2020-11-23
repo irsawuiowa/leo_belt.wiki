@@ -1,5 +1,6 @@
 # Bluetooth Progress
 > * Bluetooth was a huge pain, considering how little documentation there is on libraries for rf communication
 > * Raspberry pi now connects automatically to the feather
-> * Using a simple python script, a bluetooth socket connection is made with the feather from the pi's RFCOMM port and can send serial data through
-lkdjflasdf
+> * Using a simple python script, a bluetooth socket connection is made with the feather from the pi's RFCOMM port and can send serial data. 
+> * I currently have this program very simple and it is capable of sending the serial data "1" to the feather, which listens for any bluetooth serial input and will execute a subroutine listed below: 
+> > *d
