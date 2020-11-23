@@ -3,4 +3,6 @@
 > * Raspberry pi now connects automatically to the feather
 > * Using a simple python script, a bluetooth socket connection is made with the feather from the pi's RFCOMM port and can send serial data. 
 > * I currently have this program very simple and it is capable of sending the serial data "1" to the feather, which listens for any bluetooth serial input and will execute a subroutine listed below: 
-> > * SUBROUTINE: Buzz the actuator as well as turn on the built-in red LED light to give the developer an easier time seeing if a signal was recieved.
+> > * SUBROUTINE: Buzz the actuator as well as turn on the built-in red LED light to give the developer an easier time seeing if a signal was received.
+
+## Current problem as of 11/23/2020
