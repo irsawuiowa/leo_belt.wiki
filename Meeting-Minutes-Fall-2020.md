@@ -32,3 +32,13 @@
      * Try out BluePi Library in Python... on Pi, run two separate programs that gets data and processes images from camera and another that communicates with feather via Bluetooth. Programs on Pi will communicate via ports.
 * Could Tessa get a Pi?
 * Which feathers are we going to use?
+
+## Weekly Standup - 11/23/2020
+### Attended by Dennis, Daniel, Terry
+* Things to go over
+    * Dennis set up GitHub
+    * Dennis successfully displayed camera image next to printed data output
+    * Daniel got bluetooth working on raspberry pi using the raspberry pi as a master
+    * Daniel got bluetooth working on feathers using them as client
+    * Daniel and Dennis worked together to be able to read user input in the python terminal and send data to each feather, respective of the specified user input
+* What's next?
