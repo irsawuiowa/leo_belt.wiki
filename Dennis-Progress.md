@@ -29,3 +29,8 @@
     * I've kind of got it working.. Using std::memset, which is actually changing the data in memory. It's fine if I just parse the depth data prior to changing it, but it's obviously not the best way to do it. That, and it causes the frame to flicker quite a bit. I'm going to leave the "drawLines()" function commented out, just incase we want to use it for debugging purposes. It seems the depth data is being read pretty accurately.
     * I've made a post on the intel realsense community forums asking if other have tried doing the same thing with ImGui. I'll report back if anyone ever answers.
 
+# 11/22/2020
+* Standup meeting with Tessa
+    * Caught her up to speed on a few things that we didn't clarify with her before
+    * Discussed possibility of getting her a pi
+
