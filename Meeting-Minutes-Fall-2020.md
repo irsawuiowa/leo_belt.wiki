@@ -34,7 +34,7 @@
 * Which feathers are we going to use?
 
 ## Weekly Standup - 11/23/2020
-### Attended by Dennis, Daniel, Terry
+### Attended by Dennis, Daniel, Terry, Steve
 * Things to go over
     * Dennis set up GitHub
     * Dennis successfully displayed camera image next to printed data output
