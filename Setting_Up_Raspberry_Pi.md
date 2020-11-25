@@ -10,7 +10,7 @@
     * Go to this website: https://www.raspberrypi.org/software/operating-systems/
     * Download the option labeled "Raspberry Pi OS with desktop and recommended software"
 
-2. Burn the Raspbian image to the SD card
+## 2. Burn the Raspbian image to the SD card
     * Download Etcher from here: https://www.balena.io/etcher/
     * Run the installer and start the program
     * Plug the MicroSD card into your computer
@@ -21,13 +21,13 @@
 
 > If your computer no longer recognizes the MicroSD card as a drive, simply unplug it and plug it back in
 
-3. Enable SSH to allow remote login
+## 3. Enable SSH to allow remote login
 * We must add a configuration file to the root of the Raspbian Buster image
     * In the root of the Raspbian Buster image (located on the MicroSD), create a new file using Notepad and name it **ssh**
     * Add a *single* white space in the file
     * **IMPORTANT** - Save the file as an **All Files** type. Do *NOT* save it as a .txt file
 
-4. Add Wi-Fi network information
+## 4. Add Wi-Fi network information
 * Like the step above, we must create a file in the root of the Raspbian Buster image to configure the Wi-Fi settings
     * In the root of the Raspbian Buster image (located on the MicroSD), create a new file using Notepad and name it **wpa_supplicant.conf**
     * Paste the following contents into the file, replacing "NETWORK-NAME" with your Wi-Fi name and "NETWORK-PASSWORD" with your Wi-Fi password
@@ -44,16 +44,16 @@
     * Save the file as an **All Files** type (Not a .txt file)
 > It is advised to use a non 5gHz Wi-Fi network
 
-5. Eject the MicroSD card
+## 5. Eject the MicroSD card
 * Right-click on **Boot** and select the **Eject** option
 
-6. Boot the Raspberry Pi from the MicroSD card
+## 6. Boot the Raspberry Pi from the MicroSD card
 * Remove the MicroSD card from whichever reader you have been using
 * Plug the MicroSD card into the Raspberry Pi
 * Plug the Raspberry Pi into a power supply
 * Allow the Pi enough time to boot up (This can take up to 90 seconds)
 
-7. Login remote over Wi-Fi
+## 7. Login remote over Wi-Fi
 
 > Your computer should be connected to the same Wi-Fi that you specified in the Wi-Fi configuration file located on the MicroSD card
 
@@ -75,7 +75,7 @@
     * The default username is **pi**
     * The default password is **raspberry**
 
-8. Get the latest updates
+## 8. Get the latest updates
 
 > Make sure you're at the Pi command line: 
 
@@ -83,7 +83,7 @@
         sudo apt-get upgrade -y
         sudo apt dist-upgrade -y
 
-9. Enable VNC
+## 9. Enable VNC
 
 > Make sure you're at the Pi command line:
 
@@ -94,7 +94,7 @@
 * For the prompt to enable VNC, select **Yes (Y)**
 * For the confirmation, select **Ok**
 
-10. Change the default screen resolution
+## 10. Change the default screen resolution
 
 > You should still be in the raspi-config 
 
@@ -106,12 +106,12 @@
 > This is important as the VNC viewer may have display issues if the default resolution is picked
 > You will be able to change the resolution from within VNC in later steps
 
-11. Install VNC Viewer on your PC
+## 11. Install VNC Viewer on your PC
 
 * Go to https://www.realvnc.com/en/connect/download/viewer/
 * Run the installer
 
-12. Connect over VNC
+## 12. Connect over VNC
 
 * Run VNC Viewer
 * Type **mypi.local** into the **Connect** address bar
