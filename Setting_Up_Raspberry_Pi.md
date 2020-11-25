@@ -6,7 +6,7 @@
     * MicroSD card reader - This can be a USB or an SD card, just as long as the PC can read and write data to the microSD card
 
 # Installing Raspbian and Connecting via VNC 
-**1. Downloading Raspbian Buster with desktop**
+1. Downloading Raspbian Buster with desktop
     * Go to this website: https://www.raspberrypi.org/software/operating-systems/
     * Download the option labeled "Raspberry Pi OS with desktop and recommended software"
 
