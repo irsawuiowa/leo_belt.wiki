@@ -75,10 +75,48 @@
     * The default username is **pi**
     * The default password is **raspberry**
 
-* Change the hostname and password of the Raspberry Pi
+8. Get the latest updates
 
 > Make sure you're at the Pi command line: 
 
+        sudo apt-get update -y
+        sudo apt-get upgrade -y
+        sudo apt dist-upgrade -y
+
+9. Enable VNC
+
+> Make sure you're at the Pi command line:
+
         sudo raspi-config
 
-* Hello
+* Select **Interfacing Options** 
+* Select **VNC**
+* For the prompt to enable VNC, select **Yes (Y)**
+* For the confirmation, select **Ok**
+
+10. Change the default screen resolution
+
+> You should still be in the raspi-config 
+
+* Select **Advanced Options**
+* Select **Resolution**
+* Select anything but the default 
+* Select **Ok**
+
+> This is important as the VNC viewer may have display issues if the default resolution is picked
+> You will be able to change the resolution from within VNC in later steps
+
+11. Install VNC Viewer on your PC
+
+* Go to https://www.realvnc.com/en/connect/download/viewer/
+* Run the installer
+
+12. Connect over VNC
+
+* Run VNC Viewer
+* Type **mypi.local** into the **Connect** address bar
+* Enter **pi** as the username and **raspberry** as the password
+
+* You should be now have access to the Pi via VNC!
+
+# Setting up Intel-Realsense on the Raspberry Pi via VNC
