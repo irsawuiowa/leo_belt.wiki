@@ -19,7 +19,7 @@
         * Click **Select Drive** - This will be your MicroSD card
         * Click **Flash!** 
 
-#### If your computer no longer recognizes the MicroSD card as a drive, simply unplug it and plug it back in
+> If your computer no longer recognizes the MicroSD card as a drive, simply unplug it and plug it back in
 
 3. Enable SSH to allow remote login
 * We must add a configuration file to the root of the Raspbian Buster image
