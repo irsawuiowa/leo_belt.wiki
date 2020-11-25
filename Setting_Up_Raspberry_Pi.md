@@ -39,6 +39,5 @@ update_config=1
 network={
     ssid="NETWORK-NAME"
     psk="NETWORK-PASSWORD"
-}
-```
+}```
     * Save the file as an **All Files** type (Not a .txt file)
