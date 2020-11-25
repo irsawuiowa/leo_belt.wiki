@@ -1,27 +1,18 @@
-## Order two adafruit feathers from eshop
-### Daniel
-
-## Get raspberry pi acting as a master/hub for BLE devices
-### Tessa and Daniel
-
-## Successfully connect feather to raspberry pi 
-### Tessa and Daniel
-
-## Transmit data from pi to the feather
-### Tessa and Daniel
-
-## Display camera image along side the processed data. This will be useful for debugging accuracy of processed depths.
-### Dennis 
-
 ## 3D model the camera mount
 ### Dennis
 
+## Integrate Raspberry Pi Bluetooth Python Program into Real-sense C++ project
+### Daniel
+
 ## Update "setting up raspberry pi" guide in Dropbox
-### Dennis
+### Dennis 
 
 ## Update "Flashing to feather" guide in Dropbox
-### Dennis
+### Daniel
 
-## Update "Setting up realsense on windows"
+## Update "Setting up real-sense on windows"
 ### Dennis 
+
+## Get list of items to Steve
+
 
