@@ -19,6 +19,6 @@
         * Click **Select Drive** - This will be your MicroSD card
         * Click **Flash!** 
 
-: If your computer no longer recognizes the MicroSD card as a drive, simply unplug it and plug it back in
+#### If your computer no longer recognizes the MicroSD card as a drive, simply unplug it and plug it back in
 
 3. 
