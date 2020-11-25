@@ -43,7 +43,7 @@
         * We should probably make a document to explain 3D printing. How to do it and where the files are that the future students will need to acquire feather boxes and the camera mount. I'll make this document now and leave it blank.
     * I've created the guide for setting up the raspberry pi. It is written in a Wiki page in the GitHub and there is currently a link in the Dropbox that links to the Wiki page. I decided to use Wiki to write this guide as it has better formatting for code and other things. </br>
     * Updated the TODO list. Deleted some things that have been accomplished so far and added a few things that could/should be done in the coming weeks.
-**IF YOU'RE READING THIS** - It is important to note that Wiki has history functionality. So for example, you can see when someone edits a Wiki page and what was changed. So if we accidentally cross something off from our TODO list, then we can always go back to see what was crossed off and when. The same thing is true for progress reports and meeting minutes if that is ever relevant. 
+* **IF YOU'RE READING THIS** - It is important to note that Wiki has history functionality. So for example, you can see when someone edits a Wiki page and what was changed. So if we accidentally cross something off from our TODO list, then we can always go back to see what was crossed off and when. The same thing is true for progress reports and meeting minutes if that is ever relevant. 
 
 # What to mention in 11/30/2020 meeting
 * Finished parts list
