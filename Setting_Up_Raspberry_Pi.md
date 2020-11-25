@@ -21,4 +21,24 @@
 
 #### If your computer no longer recognizes the MicroSD card as a drive, simply unplug it and plug it back in
 
-3. 
+3. Enable SSH to allow remote login
+* We must add a configuration file to the root of the Raspbian Buster image
+    * In the root of the Raspbian Buster image (located on the MicroSD), create a new file using Notepad and name it **ssh**
+    * Add a *single* white space in the file
+    * **IMPORTANT** - Save the file as an **All Files** type. Do *NOT* save it as a .txt file
+
+4. Add Wi-Fi network information
+* Like the step above, we must create a file in the root of the Raspbian Buster image to configure the Wi-Fi settings
+    * In the root of the Raspbian Buster image (located on the MicroSD), create a new file using Notepad and name it **wpa_supplicant.conf**
+    * Paste the following contents into the file
+```
+country=US
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+
+network={
+    ssid="NETWORK-NAME"
+    psk="NETWORK-PASSWORD"
+}
+```
+    * Save the file as an **All Files** type (Not a .txt file)
