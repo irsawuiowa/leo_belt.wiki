@@ -32,7 +32,7 @@
     * In the root of the Raspbian Buster image (located on the MicroSD), create a new file using Notepad and name it **wpa_supplicant.conf**
     * Paste the following contents into the file
 
-        Please work
+            Please work
 
 
 
