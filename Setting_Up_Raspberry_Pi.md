@@ -76,3 +76,9 @@
     * The default password is **raspberry**
 
 * Change the hostname and password of the Raspberry Pi
+
+> Make sure you're at the Pi command line: 
+
+        sudo raspi-config
+
+* Hello
