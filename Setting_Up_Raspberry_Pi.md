@@ -32,13 +32,13 @@
     * In the root of the Raspbian Buster image (located on the MicroSD), create a new file using Notepad and name it **wpa_supplicant.conf**
     * Paste the following contents into the file
 
-        country=US
-        ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-        update_config=1
+            country=US
+            ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+            update_config=1
  
-        network={
-            ssid="NETWORK-NAME"
-            psk="NETWORK-PASSWORD"
-        }
+            network={
+                ssid="NETWORK-NAME"
+                psk="NETWORK-PASSWORD"
+            }
 
     * Save the file as an **All Files** type (Not a .txt file)
