@@ -7,7 +7,7 @@
 
 # Installing Raspbian and Connecting via VNC 
 1. Downloading Raspbian Buster with desktop
-: Got to this website: https://www.raspberrypi.org/software/operating-systems/
+    * Got to this website: https://www.raspberrypi.org/software/operating-systems/
 : Download the option labeled "Raspberry Pi OS with desktop and recommended software"
 
 2. Burn the Raspbian image to the SD card
