@@ -43,4 +43,4 @@ network={
 }
 ```
 
-    * Save the file as an **All Files** type (Not a .txt file)
+        * Save the file as an **All Files** type (Not a .txt file)
