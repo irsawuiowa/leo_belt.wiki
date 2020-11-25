@@ -33,4 +33,20 @@
 * Standup meeting with Tessa
     * Caught her up to speed on a few things that we didn't clarify with her before
     * Discussed possibility of getting her a pi
+# 11/23/2020
+* Weekly meeting with everyone
+
+# 11/25/2020
+* Updating documentation
+    * Making a parts list that includes everything that a functioning prototype will require to work
+        * Some parts are left blank, such as the price and links for the belt, 3D printed camera mount, 3D printer feather boxes, shirt, ankle bracelets, etc. I will update these as soon as we get more information about them.
+        * We should probably make a document to explain 3D printing. How to do it and where the files are that the future students will need to acquire feather boxes and the camera mount. I'll make this document now and leave it blank.
+
+# What to mention in 11/30/2020 meeting
+* Finished parts list
+    * Located in the Dropbox
+* Setting up Raspberry Pi user guide
+    * I've done this in the GitHub Wiki
+    * The reason for this is that Wiki allows for terminal commands to be formatted in such a way that it is very simple for users to copy and paste the commands into a terminal. I will include a link to the GitHub Wiki page in the Drobox.
+    * So far I've updated the guide to the point where the user should be able to connect to their raspberry pi via VNC viewer
 
