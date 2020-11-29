@@ -1,5 +1,9 @@
 ## TODO List
 > Anyone can modify this as they see fit
+> The higher up the objective is, the more important it is
+
+* Get list of items to Steve
+   * Anyone
 
 * 3D model the camera mount
     * Anyone
@@ -16,6 +20,5 @@
 * Update "Setting up real-sense on windows"
     * Dennis 
 
-## Get list of items to Steve
-### Whoever gets to it
+
 
