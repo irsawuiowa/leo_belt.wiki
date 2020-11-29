@@ -1,6 +1,6 @@
 ## TODO List
-> Anyone can modify this as they see fit
-> The higher up the objective is, the more important it is
+> Anyone can modify this as they see fit.
+> The higher up the objective is, the more important it is.
 
 * Get list of items to Steve
    * Anyone
