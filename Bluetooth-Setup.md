@@ -3,7 +3,7 @@
     * Raspberry Pi 4B 8gb
     * USB-C Raspberry Pi power supply
 
-## 1. Set up ** bluetoothctl **
+## 1. Set up **bluetoothctl**
 * Go to this website: https://www.raspberrypi.org/software/operating-systems/
 * Download the option labeled "Raspberry Pi OS with desktop and recommended software"
 
