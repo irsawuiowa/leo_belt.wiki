@@ -29,3 +29,6 @@
 * Repeat these steps until all 7 feathers have been flashed
 
 ## 3. Finding feathers on Raspberry Pi
+* Open the bluetooth module on the desktop GUI of the raspberry pi 
+* Select **Add Device**
+* 
