@@ -6,6 +6,4 @@
 > > * SUBROUTINE: Buzz the actuator as well as turn on the built-in red LED light to give the developer an easier time seeing if a signal was received.
 > * DEPENDENCIES FOR PYTHON SCRIPT (to my knowledge)
 > > *pybluez
-> 
-# STARTING DAILY PROGRESS HERE
-## 11/23/2020
+
