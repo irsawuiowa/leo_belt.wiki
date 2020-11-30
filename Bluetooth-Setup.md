@@ -38,4 +38,4 @@
 
 ## 4. Setting up PyBluez 
 * Open terminal 
-* Run the following command: **pip install pybluez**
+* Run command: **pip install pybluez**
