@@ -42,3 +42,8 @@
     * Daniel got bluetooth working on feathers using them as client
     * Daniel and Dennis worked together to be able to read user input in the python terminal and send data to each feather, respective of the specified user input
 * What's next?
+
+## Weekly Standup 11/29/2020
+### Attended by Dennis, Daniel, Tessa
+* Danny submitted Bluetooth Pi code to GitHub
+* Signed up for Lab3 check off time at 2:30pm Friday 12/4
