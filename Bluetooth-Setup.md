@@ -1,0 +1,2 @@
+# SET UP BLUETOOTH ON THE RASBPERRY PI 
+## * test
