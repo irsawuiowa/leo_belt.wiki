@@ -33,7 +33,9 @@
 * Select **Add Device**
 * Connect to all 7 feathers (if you get an error message stating "no usable devices", it is okay)
 * Open the terminal
-* Type "hcitool scan" and press enter
+* Run command: **hcitool scan**
 * REMEMBER ALL OF THESE MAC ADDRESSES
-* Open SendSiganls.py
-* Replace the MAC addresses of the example code with the MAC addresses of each feather 
+
+## 4. Setting up PyBluez 
+* Open terminal 
+* Run the following command: **pip install pybluez**
