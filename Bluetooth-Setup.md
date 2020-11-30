@@ -12,5 +12,6 @@
 ## 1. Setting up Arduino IDE
 * Install Arduino IDE for Windows: [download](https://www.arduino.cc/en/software)
   * Remember where you install this software! Default is C:\Program Files(x86)\Arduino
+  * Download the driver for the ESP32 Feather: [download](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
 
    
