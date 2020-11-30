@@ -10,6 +10,6 @@
 > This tutorial will describe how to set up the Adafruit feathers, as well as connect them to the Raspberry Pi to be used as peripheral devices. 
 
 ## 1. Setting up Arduino IDE
-    * Go to this website: https://www.raspberrypi.org/software/operating-systems/
+    * Go to this website: https://www.arduino.cc/en/software
 
    
