@@ -22,4 +22,5 @@
 * Open **SourceCodePlaceholder.ino** in the repository 
 * Plug in Adafruit Feather into the USB port of windows machine via the micro-USB cable
 * Select Tools>Port>COM(#) (This will usually be the first drop down on the list, if there are more than one)
+* Change the contents of the string in **SerialBT.begin** to whatever you would like the current feather to be called (ex. Feather1)
 *
