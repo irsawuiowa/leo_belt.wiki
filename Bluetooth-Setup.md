@@ -19,6 +19,6 @@
     * Again, default is C:\Program Files(x86)\Arduino\drivers)
 
 * Open Arduino IDE and select Tools>Boards>ESP32 Arduino>Adafruit ESP32 Feather
-  * Paste **code placeholder** contents into an empty sketch
-  * 
+* Plug in Adafruit Feather into the USB port of windows machine via the micro-USB cable
+* Select Tools>Port>COM(#) (This will usually be the first drop down on the list, if there are more than one)
    
