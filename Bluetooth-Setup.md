@@ -5,5 +5,8 @@
     * Adafruit HUZZAH32 - ESP32 Feather (x7)
     * Micro-USB Cable
     * Arduino IDE on a host machine
-
-## 1. Set up bluetooth on the raspberry pi 
+# Summary
+> This
+## 1. Setting up Arduino IDE
+    * Open Arduino IDE
+    * 
