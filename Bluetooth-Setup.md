@@ -19,5 +19,6 @@
     * Again, default is C:\Program Files(x86)\Arduino\drivers)
 
 * Open Arduino IDE and select Tools>Boards>ESP32 Arduino>Adafruit ESP32 Feather
-
+  * Paste **code placeholder** contents into an empty sketch
+  * 
    
