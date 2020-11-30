@@ -36,6 +36,9 @@
 * Run command: **hcitool scan**
 * REMEMBER ALL OF THESE MAC ADDRESSES
 
-## 4. Setting up PyBluez 
+## 4. Setting up PyBluez and the Python Wrapper
 * Open terminal 
 * Run command: **pip install pybluez**
+* Open SendSignals.py
+* Replace MAC addresses with MAC addresses from **hcitool scan** command in step 3
+
