@@ -11,6 +11,6 @@
 
 ## 1. Setting up Arduino IDE
 * Install Arduino IDE for Windows: [download](https://www.arduino.cc/en/software)
-* Remember where you install this software! Default is C:\Program Files(x86)\Arduino
+* * Remember where you install this software! Default is C:\Program Files(x86)\Arduino
 
    
