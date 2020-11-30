@@ -31,4 +31,9 @@
 ## 3. Finding feathers on Raspberry Pi
 * Open the bluetooth module on the desktop GUI of the raspberry pi 
 * Select **Add Device**
-* 
+* Connect to all 7 feathers (if you get an error message stating "no usable devices", it is okay)
+* Open the terminal
+* Type "hcitool scan" and press enter
+* REMEMBER ALL OF THESE MAC ADDRESSES
+* Open SendSiganls.py
+* Replace the MAC addresses of the example code with the MAC addresses of each feather 
