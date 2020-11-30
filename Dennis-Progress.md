@@ -45,7 +45,24 @@
     * Updated the TODO list. Deleted some things that have been accomplished so far and added a few things that could/should be done in the coming weeks.
 ## **IF YOU'RE READING THIS** - It is important to note that Wiki has history functionality. So for example, you can see when someone edits a Wiki page and what was changed. So if we accidentally cross something off from our TODO list, then we can always go back to see what was crossed off and when. The same thing is true for progress reports and meeting minutes if that is ever relevant. 
 
+11/27/2020
+* Working on fixing some errors in collecting depth data of certain pixels 
+    * Went through one frame at a time and collected the coordinates of the pixels showing inconsistent data and added them to a vector
+    * Seems like all pixels on outer edge are weird and there's something weird with boundaries of the specified sections
+* Fixing outer boundaries
+    * So I've come across 3 discussion threads (which is a lot for this camera) that all mention bad data around the edges of the camera. I think I'm going to chalk this up to something beyond my limitations and just omit those data points. We're not really losing any FOV by doing this, we're talking the absolute edge pixels of the image.
+* Fixing boundaries of specified sections
+   * Yeah I'm just dumb.. In a few places I had > or < in my if-statements that should have been >= or <=. Oops. 
+* I think all of the data is clean now! No inaccuracies that I can tell.
+* The above statement is regarding the up-close depth data. Anything over ~8m seems to be iffy, but I assume that this is negligible as we probably only want to start buzzing the actuator at ~3m or so (if that). 
+
+# 11/29/2020
+* Helped Danny right before weekly standup push the initial code for the raspberry pi to the GitHub
+
 # What to mention in 11/30/2020 meeting
+* Fixing inaccurate data collected by the camera
+    * Edge cases - I assume it's ok that I just omit these? It shortens the FOV, but we're talking 1 pixel of width and 1 pixel of depth.
+    * Fixed section edges - < != <= 
 * Finished parts list
     * Located in the Dropbox
 * Setting up Raspberry Pi user guide
