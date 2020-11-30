@@ -6,8 +6,4 @@
     * Micro-USB Cable
     * Arduino IDE on a host machine
 
-
-
 ## 1. Set up bluetooth on the raspberry pi 
-* Go to this website: https://www.raspberrypi.org/software/operating-systems/
-* Download the option labeled "Raspberry Pi OS with desktop and recommended software"
