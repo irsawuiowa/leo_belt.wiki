@@ -24,3 +24,8 @@
 * Select Tools>Port>COM(#) (This will usually be the first drop down on the list, if there are more than one)
 * Change the contents of the string in **SerialBT.begin** to whatever you would like the current feather to be called (ex. Feather1)
 * Press **upload** and wait for "Hard Reset" to show up in console
+* Unplug feather and plug in new feather 
+* Change port to the new port that appears in Tools>Port
+* Repeat these steps until all 7 feathers have been flashed
+
+## 3. Finding feathers on Raspberry Pi
