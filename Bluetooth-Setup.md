@@ -18,5 +18,5 @@
   * Navigate to **Device Manager>Ports**, right click on **Communications Port (COM1)** and select "update driver". Then click "Browse my computer for driver software". From here, select the file path to which your Arduino driver path is.
     * Again, default is C:\Program Files(x86)\Arduino\drivers)
 
-*Open Arduino IDE and follow Tools>Boards>ESP32 Arduino>Adafruit ESP32 Feather
+* Open Arduino IDE and follow Tools>Boards>ESP32 Arduino>Adafruit ESP32 Feather
    
