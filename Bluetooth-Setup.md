@@ -10,8 +10,8 @@
 > This tutorial will describe how to set up the Adafruit feathers, as well as connect them to the Raspberry Pi to be used as peripheral devices. 
 
 ## 1. Setting up Arduino IDE
-* Install Arduino IDE for Windows: [download](https://www.arduino.cc/en/software)
+* Install Arduino IDE for Windows: [click here](https://www.arduino.cc/en/software)
   * Remember where you install this software! Default is C:\Program Files(x86)\Arduino
-  * Download the driver for the ESP32 Feather: [download](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
+  * Download the driver for the ESP32 Feather: [click here](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
 
    
