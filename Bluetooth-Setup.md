@@ -14,6 +14,6 @@
   * Remember where you install this software! Default is C:\Program Files(x86)\Arduino
 * Download the driver for the ESP32 Feather: [click here](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
   * Navigate to downloads > select **CP210x Universal Windows Driver**
-
+  * Drag this .zip file into your **drivers** folder (C:\Program Files(x86)\Arduino\drivers)
 
    
