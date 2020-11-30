@@ -18,7 +18,7 @@
   * Navigate to **Device Manager>Ports**, right click on **Communications Port (COM1)** and select "update driver". Then click "Browse my computer for driver software". From here, select the file path to which your Arduino driver path is.
     * Again, default is C:\Program Files(x86)\Arduino\drivers)
 
-##2. Flashing to the Feather
+## 2. Flashing to the Feather
 * Open Arduino IDE and select Tools>Boards>ESP32 Arduino>Adafruit ESP32 Feather
 * Plug in Adafruit Feather into the USB port of windows machine via the micro-USB cable
 * Select Tools>Port>COM(#) (This will usually be the first drop down on the list, if there are more than one)
