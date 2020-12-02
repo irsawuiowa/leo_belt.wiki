@@ -47,3 +47,11 @@
 ### Attended by Dennis, Daniel, Tessa
 * Danny submitted Bluetooth Pi code to GitHub
 * Signed up for Lab3 check off time at 2:30pm Friday 12/4
+
+## Weekly Standup 12/2/2020
+### Attended by Daniel, Tessa
+* Using Python to send signals between Pi(master uC) and Feathers(uC to control buzzing) --done
+     * Essentially using socket connections via Bluetooth to send serial data
+* Current issue: bridging python and C++ 
+     * Camera to Pi code is in C++
+     * Pi to feather code is in Python
