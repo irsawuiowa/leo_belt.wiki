@@ -70,3 +70,18 @@
     * The reason for this is that Wiki allows for terminal commands to be formatted in such a way that it is very simple for users to copy and paste the commands into a terminal. I will include a link to the GitHub Wiki page in the Drobox.
     * So far I've updated the guide to the point where the user should be able to connect to their raspberry pi via VNC viewer
 
+# 12/2/2020
+* Starting to look over 3D print stuff for the feather boxes and the GoPro camera 
+* The bottom of the feather box was still accessible in the old files in the Dropbox. The top is no where to be seen.
+    * There are other feather boxes available online, but none that have the small circular hole that house the vibration motor.
+    * Decided to just make a top for the current enclosure bottom that is available. Slightly modified the current enclosure because it has small things that aren't needed (spot for wires to leave the box, weird screw positioning, etc.)
+* There is a single GoPro mount 3D file available online for another similar camera (T200 series). I modified the 3D file to fit the D435i camera mounting screws. 
+* Submitting 3D print orders for both the feather enclosure and the camera mount
+* Submitting an order for some screws to mount the camera and some batteries for my caliper for measurements :) 
+
+# 12/3/2020
+* Got the prints today
+* First impressions:
+    * The print quality is terrible. I knew this would be the case, but they are so much worse than I remember. It will work for a prototype, but you would honestly want a better quality for anything you're looking to show off.
+    * Due to the print quality, the top of the feather enclosure does not fit snuggly with the bottom of the feather enclosure. I know that this is due to the print quality from the eshop, but I may adjust the tolerance of the lid to allow for poor quality prints for the time being. There's no reason the lid has to fit snuggly since we will eventually order screws to keep the lids on the enclosures.
+    * I messed up the file for the camera mount. I know where I went wrong and now that I have batteries for my caliper I can fix it. 
