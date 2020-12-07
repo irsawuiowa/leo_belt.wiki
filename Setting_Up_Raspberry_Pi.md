@@ -120,3 +120,6 @@
 * You should be now have access to the Pi via VNC!
 
 # Setting up Intel-Realsense on the Raspberry Pi via VNC
+* Start by updating, upgrading, and installing dependencies and tools
+    sudo apt-get update && sudo apt-get dist-upgrade
+    sudo apt-get install automake libtool vim cmake libusb-1.0-0-dev libx11-dev xorg-dev libglu1-mesa-dev
