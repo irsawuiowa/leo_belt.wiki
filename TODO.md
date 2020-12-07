@@ -6,19 +6,17 @@
    * Anyone
 
 * 3D model the camera mount
-    * Anyone
+    * Dennis is working on it
 
 * Integrate Raspberry Pi Bluetooth Python Program into Real-sense C++ project
     * Daniel
-
-* Update "setting up raspberry pi" guide in Dropbox
-    * Dennis 
 
 * Update "Flashing to feather" guide in Dropbox
     * Daniel
 
 * Update "Setting up real-sense on windows"
     * Dennis 
+    * I'm going to keep this, but this is on the backburner. Setting up the RPi also sets up the environment for developing on the RPi and frankly, going forward it's likely better we just do all development on the RPi so that we know the environments don't conflict. 
 
 
 
