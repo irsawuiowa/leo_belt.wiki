@@ -150,3 +150,76 @@
 * Apply the change:
 
         source ~/.bashrc
+## Installation
+* Install *protobuf* -- Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data:
+
+        cd ~
+        git clone --depth=1 -b v3.10.0 https://github.com/google/protobuf.git
+        cd protobuf
+        ./autogen.sh
+        ./configure
+        make -j1
+        sudo make install
+        cd python
+        export LD_LIBRARY_PATH=../src/.libs
+        python3 setup.py build --cpp_implementation 
+        python3 setup.py test --cpp_implementation
+        sudo python3 setup.py install --cpp_implementation
+        export PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=cpp
+        export PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION_VERSION=3
+        sudo ldconfig
+        protoc --version
+* Install *libtbb-dev* parallelism library for C++:
+
+        cd ~
+        wget https://github.com/PINTO0309/TBBonARMv7/raw/master/libtbb-dev_2018U2_armhf.deb
+        sudo dpkg -i ~/libtbb-dev_2018U2_armhf.deb
+        sudo ldconfig
+        rm libtbb-dev_2018U2_armhf.deb
+* Install RealSense SDK *librealsense*: 
+
+        cd ~/librealsense
+        mkdir  build  && cd build
+        cmake .. -DBUILD_EXAMPLES=true -DCMAKE_BUILD_TYPE=Release -DFORCE_LIBUVC=true
+        make -j1
+        sudo make install
+
+* Install RealSense SDK *pyrealsense2* Python bindings for *librealsense*:
+
+        cd ~/librealsense/build
+        cmake .. -DBUILD_PYTHON_BINDINGS=bool:true -DPYTHON_EXECUTABLE=$(which python3)
+        make -j1
+        sudo make install
+* Modify the path by adding the following line to the *.bashrc* file:
+
+        export PYTHONPATH=$PYTHONPATH:/usr/local/lib
+* Apply the change:
+
+        source ~/.bashrc
+* Install *OpenGL*:
+
+        sudo apt-get install python-opengl
+        sudo -H pip3 install pyopengl
+        sudo -H pip3 install pyopengl_accelerate==3.1.3rc1
+* Change pi settings (enable *OpenGL*):
+
+        sudo raspi-config
+        "7. Advanced Options" – "A8 GL Driver" – "G2 GL (Fake KMS)"
+## Making sure it works
+* Plug the D435i into one of the two blue USB ports on the RPi
+* Open the *realsense-viewer* application by running the following command:
+
+        realsense-viewer
+> The USB must be BLUE. This signifies that the port is type USB 3.0 which is required for the camera
+
+## Cloning the LEO_Belt project
+* Clone the project
+
+        git clone https://github.com/irsawuiowa/leo_belt.git
+* Run the project
+
+        cd ~
+        cd leo_belt/build
+        ./rs-hello-realsense
+
+** You're Done!! **
