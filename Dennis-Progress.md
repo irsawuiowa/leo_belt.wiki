@@ -91,3 +91,16 @@
 * Looking into ESP NOW
     * Unlimited # of slaves
 * Serial communication between pi and feather master
+
+# What to talk about in 12/7 meeting
+* Last week I worked on 3D prints
+    * Bottom part of feather enclosure was in Dropbox, but top wasn't
+    * Had to design a new top
+    * New camera -> new 3D GoPro mount. Designed one
+    * Quality is even worse than I remember, but it will suffice for a prototype
+    * Due to quality, the top of the enclosure won't mesh with the bottom of the enclosure. I will increase the tolerance of the top to allow for poor quality print. This will be fine since the enclosures will eventually be held together with machine screws.
+
+* Documentation for a new developer to setup a RPi and run my code on it is complete.
+    * From start to finish, every single step is written down and well-documented. I truly believe that by following my guide to a T, someone who has no prior experience will be able to set this system up.
+
+    * I messed up on the camera mount, but now that
