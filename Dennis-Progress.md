@@ -85,3 +85,9 @@
     * The print quality is terrible. I knew this would be the case, but they are so much worse than I remember. It will work for a prototype, but you would honestly want a better quality for anything you're looking to show off.
     * Due to the print quality, the top of the feather enclosure does not fit snuggly with the bottom of the feather enclosure. I know that this is due to the print quality from the eshop, but I may adjust the tolerance of the lid to allow for poor quality prints for the time being. There's no reason the lid has to fit snuggly since we will eventually order screws to keep the lids on the enclosures.
     * I messed up the file for the camera mount. I know where I went wrong and now that I have batteries for my caliper I can fix it. 
+
+# 12/6/2020
+* Starting to work on BLE stuff today
+* Looking into ESP NOW
+    * Unlimited # of slaves
+* Serial communication between pi and feather master
