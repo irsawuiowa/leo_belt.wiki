@@ -59,7 +59,7 @@
 ## Weekly Standup 12/6/2020
 ### Skipped due to everyone being busy
 
-# Weekly Standup 12/9/2020
+## Weekly Standup 12/9/2020
 ### Attended by Daniel, Tessa and Dennis
 * Dennis start working on bluetooth this week and re-submitted the files to be printed today
 * Danny has been continuing work on bluetooth but has been busy with finals
