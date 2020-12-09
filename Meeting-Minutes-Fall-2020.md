@@ -55,3 +55,6 @@
 * Current issue: bridging python and C++ 
      * Camera to Pi code is in C++
      * Pi to feather code is in Python
+
+## Weekly Standup 12/6/2020
+## Skipped due to everyone being busy
