@@ -104,3 +104,12 @@
 
 * Documentation for a new developer to setup a RPi and run my code on it is complete.
     * From start to finish, every single step is written down and well-documented. I truly believe that by following my guide to a T, someone who has no prior experience will be able to set this system up.
+
+# 12/8/2020
+* Continued working with the esp32 feathers
+* Think I'm making some progress, but I don't want to speak too soon
+
+# 12/9/2020
+* Submitted files to be printed
+    * Top of enclosure
+    * Camera mount
