@@ -57,4 +57,10 @@
      * Pi to feather code is in Python
 
 ## Weekly Standup 12/6/2020
-## Skipped due to everyone being busy
+### Skipped due to everyone being busy
+
+# Weekly Standup 12/9/2020
+### Attended by Daniel, Tessa and Dennis
+* Dennis start working on bluetooth this week and re-submitted the files to be printed today
+* Danny has been continuing work on bluetooth but has been busy with finals
+* Filled in Tessa on the state of her equipment and the project
