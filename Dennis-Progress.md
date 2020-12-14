@@ -113,3 +113,18 @@
 * Submitted files to be printed
     * Top of enclosure
     * Camera mount
+
+# 12/11/2020
+* Received files
+    * Camera mount works! It works well enough. The screws I currently have it in are too long, but the shop doesn't have any different lengths in this size so we'll have to order some eventually.
+    * The top of the enclosure is so-so. It will work for now, but I'm hesitant to print more. I'm going to see about creating a new file that will allow for a switch to be embedded.
+* Working on bluetooth again
+    * Right now, the master feather can send individual signals to feathers. I've tested 10 at one time and it seems to work fine. I'm limited to 10 because of cables, but I suppose I could charge batteries and see how many I can run at once.
+    * Next step is to get serial communication between the RPi and the master feather working. 
+
+# 12/12/2020
+* Bluetooth work
+    * RPi and master feather now have serial communication (both ways). RPi can tell the master feather to send a signal to slave feather 1,2,3... and it will do it.
+    * Time is negligible. Serial communication happens quicker than the camera can process frames so the camera is the bottleneck (good thing). 
+    * Can also send varying data across bluetooth now. So, rather than just interpreting whether there is a message, the slave feathers can parse a message and change vibration intensities accordingly. 
+    * This basically completes the bluetooth work. Only thing left to do is send varying data according to the depth data being processed.
