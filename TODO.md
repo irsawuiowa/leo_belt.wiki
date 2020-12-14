@@ -15,5 +15,6 @@
 * User interface ????  Set distance, on/off, infra-red vs other modes?
 * charging/feedback monitor system?
 * Pi case carrying
+* Investigate gaming vests (hHaptics???)
 
 
