@@ -64,3 +64,6 @@
 * Dennis start working on bluetooth this week and re-submitted the files to be printed today
 * Danny has been continuing work on bluetooth but has been busy with finals
 * Filled in Tessa on the state of her equipment and the project
+
+## Weekly Standup 12/14/2020
+### Skipped
