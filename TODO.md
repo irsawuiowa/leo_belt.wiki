@@ -5,12 +5,6 @@
 * Get list of items to Steve
    * Anyone
 
-* 3D model the camera mount and feather box
-    * Dennis is working on it
-
-* Integrate Raspberry Pi Bluetooth Python Program into Real-sense C++ project
-    * Daniel
-
 * Update "Flashing to feather" guide in Dropbox
     * Daniel
 
