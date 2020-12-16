@@ -69,4 +69,3 @@
 ### Skipped
 
 ## Weekly Standup 12/16/2020
-### Danny and Tessa no-call no-show 
