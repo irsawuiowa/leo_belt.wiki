@@ -128,3 +128,10 @@
     * Time is negligible. Serial communication happens quicker than the camera can process frames so the camera is the bottleneck (good thing). 
     * Can also send varying data across bluetooth now. So, rather than just interpreting whether there is a message, the slave feathers can parse a message and change vibration intensities accordingly. 
     * This basically completes the bluetooth work. Only thing left to do is send varying data according to the depth data being processed.
+
+# 12/16/2020
+* Bluetooth work
+    * Varying intensities now works very well. I ran a test function that communicates with a single feather. If the closest pixel on the screen is less than .3m then it vibrates at 255. If it is further then it vibrates at 50.
+    * I'm unsure as to what I want to do next. I'm thinking of trying to test the full system, but it's going to be annoying/almost impossible without 8 feather boxes so I may just wait.
+* Displaying image
+    * I finished the code to display the image alongside the depth data a few weeks ago, but I never integrated the existing code with it on the RPi. I'm going to do that now since we'll need the picture to gauge whether our prototype is accurate.
