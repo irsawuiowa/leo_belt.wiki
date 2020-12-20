@@ -3,7 +3,7 @@
 > The higher up the objective is, the more important it is.
 
 * Update "Flashing to feather" guide in Dropbox
-    * Daniel
+    * Daniel ------DONE ----------
 
 * Update "Setting up real-sense on windows"
     * Dennis 
