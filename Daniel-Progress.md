@@ -1,4 +1,4 @@
-# Bluetooth Progress
+## Bluetooth Progress
 > * Bluetooth was a huge pain, considering how little documentation there is on libraries for rf communication
 > * Raspberry pi now connects automatically to the feather
 > * Using a simple python script, a bluetooth socket connection is made with the feather from the pi's RFCOMM port and can send serial data. 
@@ -7,3 +7,8 @@
 > * DEPENDENCIES FOR PYTHON SCRIPT (to my knowledge)
 > > *pybluez
 
+# STARTING DAILY PROGRESS HERE
+
+##12/19/2020
+> * Research GUI techniques and the most ergonomically friendly UI that is available to use
+> * Finished with flashing to feathers wiki
