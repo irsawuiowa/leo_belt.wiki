@@ -9,6 +9,6 @@
 
 # STARTING DAILY PROGRESS HERE
 
-##12/19/2020
+## 12/19/2020
 > * Research GUI techniques and the most ergonomically friendly UI that is available to use
 > * Finished with flashing to feathers wiki
