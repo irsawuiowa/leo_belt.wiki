@@ -135,3 +135,7 @@
     * I'm unsure as to what I want to do next. I'm thinking of trying to test the full system, but it's going to be annoying/almost impossible without 8 feather boxes so I may just wait.
 * Displaying image
     * I finished the code to display the image alongside the depth data a few weeks ago, but I never integrated the existing code with it on the RPi. I'm going to do that now since we'll need the picture to gauge whether our prototype is accurate.
+
+# 12/19/2020
+* Continuing work on getting the image displayed next to data on the RPi
+    * Giving up for the day.. No luck
