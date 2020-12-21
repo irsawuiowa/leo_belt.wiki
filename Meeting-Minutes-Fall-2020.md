@@ -69,3 +69,17 @@
 ### Skipped
 
 ## Weekly Standup 12/16/2020
+### Skipped
+
+## Weekly Standup 12/20/2020
+* Going to skip stand ups until January 3rd (Tuesday)
+* None of us are really going to work on it this week. If we do it will be individually.
+* Dennis worked on bluetooth. Realized he had to display the image on the RPi in order to accurately debug the bluetooth devices. Got stuck trying to display the image because of library dependencies.
+    * Going to continue working on getting the image displayed on the RPi this week
+* Danny has been researching
+    * GUIs
+    * Battery monitoring
+* Danny is going to work on GUI stuff -> Either LCD or phone
+* Tessa is going to be doing 3D modeling stuff (Won't start working until after the new year's)
+    * Contingent on whether we are using battery monitoring hardware (that we have in our posession)
+* Potential upgrade to enclosure for RPI, camera and battery
