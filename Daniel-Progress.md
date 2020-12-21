@@ -12,3 +12,10 @@
 ## 12/19/2020
 > * Research GUI techniques and the most ergonomically friendly UI that is available to use
 > * Finished with flashing to feathers wiki
+
+## 12/20/2020
+> * Found a method to call function from the feathers for battery monitoring
+> * Building a list of all GUI requirements (ASK)
+> * Going to attempt to create eye tracking software GUI (ask about python vs. C++ and if we can use eye tracking and eye tracking GUI independently. 
+> * Attempting to get rs-align-advanced working on the pi so Dennis can embed his code, many linker errors
+
