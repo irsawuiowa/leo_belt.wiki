@@ -25,4 +25,4 @@
 ## 12/22/2020
 > * Created a wiki page to help Dennis import CMakeLists.txt file and import necessary libraries.
 > > * [setting up rs align advanced on pi](https://github.com/irsawuiowa/leo_belt/wiki/Setting-up-rs-align-advanced-on-pi)
-> * Dennis changed git hub folders for simplicity and documentation purposes, full functional code is ready
+> * Dennis changed git hub folders for simplicity and documentation purposes, full functional code is ready to be pulled from git
