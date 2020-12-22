@@ -11,4 +11,4 @@
 > * sudo apt-get install build-essential
 > * sudo apt-get install libglew1.5-dev libglm-dev
 
-# Pull the CMakeLists.txt
+# Copy the CMakeListsRS-ALIGN.txt file and replace your CMakeLists.txt file components.
