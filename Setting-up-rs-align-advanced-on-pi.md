@@ -16,3 +16,21 @@
 ### Copy the CMakeListsRSALIGN.txt file and replace your CMakeLists.txt file components.
 
 * [CMakeListsRSALIGN.txt](https://github.com/irsawuiowa/leo_belt/blob/b2e508982552aad238013a16c1ab4dc28c0c2c58/CMakeListsRSALIGN.txt)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Created by Daniel: Tuesday, Dec 22
