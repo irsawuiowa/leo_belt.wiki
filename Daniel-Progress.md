@@ -19,3 +19,4 @@
 > * Going to attempt to create eye tracking software GUI (ask about python vs. C++ and if we can use eye tracking and eye tracking GUI independently. 
 > * Attempting to get rs-align-advanced working on the pi so Dennis can embed his code, many linker errors
 > * New error popped up on rs-align-advanced... Linker Error, working on linking OpenGL to the project. After that, we should be good to go.
+> * UPDATE: LINKAGE ERRORS GONE, RS-ALIGN-ADVANCED 100% FUNCTIONAL WITH NO ERRORS
