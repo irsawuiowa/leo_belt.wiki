@@ -24,3 +24,4 @@
 
 ## 12/22/2020
 > * Created a wiki page to help Dennis import CMakeLists.txt file and import necessary libraries.
+> > * Setting up rs align advanced on pi
