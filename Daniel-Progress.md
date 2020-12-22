@@ -22,5 +22,5 @@
 > * UPDATE: LINKAGE ERRORS GONE, RS-ALIGN-ADVANCED 100% FUNCTIONAL WITH NO ERRORS
 > * rs-align-advanced.cpp works on raspberry pi, allowing us to place side by side image of depth and regular image. 
 
-## 12/21/2020
+## 12/22/2020
 > * Created a wiki page to help Dennis import CMakeLists.txt file and import necessary libraries.
