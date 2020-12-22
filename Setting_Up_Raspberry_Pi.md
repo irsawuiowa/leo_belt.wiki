@@ -201,6 +201,18 @@
         sudo apt-get install python-opengl
         sudo -H pip3 install pyopengl
         sudo -H pip3 install pyopengl_accelerate==3.1.3rc1
+* Install additional libraries
+
+        sudo apt-get build-dep glfw
+        sudo apt-get install freeglut3
+        sudo apt-get install freeglut3-dev
+        sudo apt-get install binutils-gold
+        sudo apt-get install g++ cmake
+        sudo apt-get install libglew-dev
+        sudo apt-get install g++
+        sudo apt-get install mesa-common-dev
+        sudo apt-get install build-essential
+        sudo apt-get install libglew1.5-dev libglm-dev
 * Change pi settings (enable *OpenGL*):
 
         sudo raspi-config
