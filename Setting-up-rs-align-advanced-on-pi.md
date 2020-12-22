@@ -1,4 +1,6 @@
-# First, install the additional necessary libraries
+# How to have rs-align-advanced work on the pi
+
+## First, install the additional necessary libraries
 > * sudo apt-get update 
 > * sudo apt-get build-dep glfw
 > * sudo apt-get install freeglut3
@@ -11,4 +13,4 @@
 > * sudo apt-get install build-essential
 > * sudo apt-get install libglew1.5-dev libglm-dev
 
-# Copy the CMakeListsRS-ALIGN.txt file and replace your CMakeLists.txt file components.
+## Copy the CMakeListsRS-ALIGN.txt file and replace your CMakeLists.txt file components.
