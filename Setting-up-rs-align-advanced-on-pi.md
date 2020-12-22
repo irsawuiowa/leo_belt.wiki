@@ -1,6 +1,9 @@
 # How to have rs-align-advanced work on the pi
 
-### First, install the additional necessary libraries
+### First, copy and paste the librealsense library to the desktop (this will be used for developing) 
+> * Navigate to examples and rs-align-advanced, and use this as the development folder
+
+### Next, install the additional necessary libraries
 > * sudo apt-get update 
 > * sudo apt-get build-dep glfw
 > * sudo apt-get install freeglut3
