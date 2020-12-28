@@ -33,3 +33,4 @@
 > > * I will embed code for buzzing the feathers into the eye tracking program. 
 > > * This will allow for one connection to the master through the windows machine, and test the accuracy of the feathers at the anatomical position of the body. 
 > * Eye Tracker code does not build and documentation does not lead to a successful outcome
+> * Need dynamic link libraries of the software that I do not have (maybe develop on the eye tracker computer instead of PC?)
