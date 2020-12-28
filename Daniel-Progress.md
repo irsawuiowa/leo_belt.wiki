@@ -33,4 +33,7 @@
 > > * I will embed code for buzzing the feathers into the eye tracking program. 
 > > * This will allow for one connection to the master through the windows machine, and test the accuracy of the feathers at the anatomical position of the body. 
 > * Eye Tracker code does not build and documentation does not lead to a successful outcome
-> * Need dynamic link libraries of the software that I do not have (maybe develop on the eye tracker computer instead of PC?)
+> > * Need dynamic link libraries of the software that I do not have (maybe develop on the eye tracker computer instead of PC?)
+> * Eye tracker code works! Now we just need the actual tracker hooked up.
+> * Got in contact with SR support (tracker company) and got a free copy of EyeLink SDK for us to develop in
+> * Next step is to prototype the feathers into the code given, would be nice to see the code run in person first with the tracker
