@@ -32,3 +32,4 @@
 > > * The plan is to develop on windows. If the ESP-NOW configuration of the features is platform independent like we discussed, we can bypass the raspberry pi for testing purposes. 
 > > * I will embed code for buzzing the feathers into the eye tracking program. 
 > > * This will allow for one connection to the master through the windows machine, and test the accuracy of the feathers at the anatomical position of the body. 
+> * Eye Tracker code does not build and documentation does not lead to a successful outcome
