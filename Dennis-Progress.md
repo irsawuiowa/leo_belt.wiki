@@ -139,3 +139,22 @@
 # 12/19/2020
 * Continuing work on getting the image displayed next to data on the RPi
     * Giving up for the day.. No luck
+
+# 12/22/2020
+* Grabbed the additional libraries on Daniels wiki page
+* Pushed updated branch to GitHub
+* Image now can now be displayed on the RPi and the current version of the project is pushed to GitHub
+* Updated RPi user guide to reflect current state of GitHub main branch
+
+# 12/23/2020
+* Now that image is displayed on RPi I could start adding all of the feathers, but I only brought two back with me so I'm going to try to get the image to display a different color based on depth.
+    * This GUI library is terrible to deal with. Going to try 3 approaches to get some form of color displayed over a range of pixels
+        * [X] Overlay a new window over the old window and have it be colored, but transparent
+        * [X] Change the color of each pixel over a certain range dependent on closest depth in that range (pretty sure this will overwrite the picture)
+        * [] Incorporate another GUI library. Don't really want to do this
+* None of the above worked. I haven't tried adding another GUI library yet, but I want that to be last case scenario as that will make the project even more confusing more future students.
+
+# 12/27/2020
+* Continuing work on the displaying color depth data. 
+    * Worked for a few hours. Not really anything worth noting, but I am not sure where to go from here. Posted on a few forums hoping for a response.
+ 
