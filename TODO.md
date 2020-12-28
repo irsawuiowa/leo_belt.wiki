@@ -11,6 +11,7 @@
     * Possibly in the GUI?
 * Pi case carrying
     * Just on the belt. Probably just a velcro strap
+    * 3D printing? -- Tessa
 * Investigate gaming vests (hHaptics???)
 
 * Update "Setting up real-sense on windows"
