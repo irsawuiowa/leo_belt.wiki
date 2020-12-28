@@ -17,3 +17,5 @@
 * Update "Setting up real-sense on windows"
     * Dennis 
     * I'm going to keep this, but this is on the backburner. Setting up the RPi also sets up the environment for developing on the RPi and frankly, going forward it's likely better we just do all development on the RPi so that we know the environments don't conflict. 
+
+* Create "Setting up the raspberry pi on Mac" -- DANNY 
