@@ -26,3 +26,9 @@
 > * Created a wiki page to help Dennis import CMakeLists.txt file and import necessary libraries.
 > > * [setting up rs align advanced on pi](https://github.com/irsawuiowa/leo_belt/wiki/Setting-up-rs-align-advanced-on-pi)
 > * Dennis changed git hub folders for simplicity and documentation purposes, full functional code is ready to be pulled from git
+
+## 12/28/2020
+> * Creating plan for eye tracker
+> > * The plan is to develop on windows. If the ESP-NOW configuration of the features is platform independent like we discussed, we can bypass the raspberry pi for testing purposes. 
+> > * I will embed code for buzzing the feathers into the eye tracking program. 
+> > * This will allow for one connection to the master through the windows machine, and test the accuracy of the feathers at the anatomical position of the body. 
