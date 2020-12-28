@@ -2,7 +2,7 @@
 > Anyone can modify this as they see fit.
 > The higher up the objective is, the more important it is.
 
-* Eye-tracker simulation code -- DANIEL
+* Eye-tracker simulation code -- DANNY
 * on/off of vibrators system
     * Once we get feather boxes designed, solder pushbutton switch to the feather
 * User interface ????  Set distance, on/off, infra-red vs other modes?
