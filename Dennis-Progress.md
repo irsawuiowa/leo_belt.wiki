@@ -158,3 +158,5 @@
 * Continuing work on the displaying color depth data. 
     * Worked for a few hours. Not really anything worth noting, but I am not sure where to go from here. Posted on a few forums hoping for a response.
  
+# 12/30/2020
+* Still no progress on displaying a single rectangle on the screen. A big difficulty for me has been the fact that there are rarely compiler errors when trying to draw/add anything to the GUI so I have nothing to go off of. Rather than getting an error to give me some sense of direction, I just won't get the results I want on screen. 
