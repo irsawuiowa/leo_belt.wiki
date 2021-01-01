@@ -37,3 +37,9 @@
 > * Eye tracker code works! Now we just need the actual tracker hooked up.
 > * Got in contact with SR support (tracker company) and got a free copy of EyeLink SDK for us to develop in
 > * Next step is to prototype the feathers into the code given, would be nice to see the code run in person first with the tracker
+
+## 1/1/2021
+> * Looked into eye tracker code and figured out its functionality and what each file does
+> * Going to embed feathers into code as soon as possible using ESP-NOW functionality
+> > * Waiting on feather code for ESP-NOW 
+> * Plan is to test feather triggering with shapes on different parts of screen as soon as feather code recieved
