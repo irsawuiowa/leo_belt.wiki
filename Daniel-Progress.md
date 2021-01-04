@@ -59,5 +59,5 @@
 > * Ready to integrate Dennis's ESP-NOW code into the feathers so that testing may begin
 > * Need documentation on main computer functions for EPS-NOW as well
 
-
-
+### NEXT STEPS
+> * Test actuators on respective places on body to test accuracy and efficacy. 
