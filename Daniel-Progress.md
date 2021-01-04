@@ -56,7 +56,7 @@
 > > * Username: *SpatialAwareness*
 > > * Password: *Leobelt1* 
 > * Figured out how the code for the eye tracker works
-> * Need ESPNOW feather code
+> * Need ESP-NOW feather code
 > * Ready to integrate ESP-NOW code into the feathers so that testing may begin
 > * Need documentation on main computer functions for EPS-NOW as well
 
