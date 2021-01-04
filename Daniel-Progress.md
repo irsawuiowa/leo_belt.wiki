@@ -43,3 +43,8 @@
 > * Going to embed feathers into code as soon as possible using ESP-NOW functionality
 > > * Waiting on feather code for ESP-NOW 
 > * Plan is to test feather triggering with shapes on different parts of screen as soon as feather code recieved
+
+## 1/4/2021
+> * Waiting on ESP-NOW code to be pushed to the repo
+> * As soon as it's pushed, I am going to embed it into the eye tracking software
+> > * After this, we should be in the clear to start running tests on the actuators and their accuracy
