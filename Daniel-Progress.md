@@ -55,5 +55,9 @@
 > * Talked to SR support and got free access to the Eyelink software as well as the SDK that contains all the necessary files to prototype
 > > * Username: *SpatialAwareness*
 > > * Password: *Leobelt1* 
+> * Figured out how the code for the eye tracker works
+> * Ready to integrate Dennis's ESP-NOW code into the feathers so that testing may begin
+> * Need documentation on main computer functions for EPS-NOW as well
+
 
 
