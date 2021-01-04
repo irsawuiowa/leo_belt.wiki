@@ -48,3 +48,12 @@
 > * Waiting on ESP-NOW code to be pushed to the repo
 > * As soon as it's pushed, I am going to embed it into the eye tracking software
 > > * After this, we should be in the clear to start running tests on the actuators and their accuracy
+
+## WEEKLY MILESTONE UPDATE FOR THE MEETING TO TALK ABOUT
+> * Got the eye tracker software to compile and run
+> * Shapes now show up to the screen
+> * Talked to SR support and got free access to the Eyelink software as well as the SDK that contains all the necessary files to prototype
+> > * Username: *SpatialAwareness*
+> > * Password: *Leobelt1* 
+
+
