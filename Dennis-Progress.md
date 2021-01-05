@@ -160,3 +160,8 @@
  
 # 12/30/2020
 * Still no progress on displaying a single rectangle on the screen. A big difficulty for me has been the fact that there are rarely compiler errors when trying to draw/add anything to the GUI so I have nothing to go off of. Rather than getting an error to give me some sense of direction, I just won't get the results I want on screen. 
+
+# 1/5/2020
+* I've been in contact with Tyler Bell regarding the realsense library
+* I realized that the old project had a convenient carrying case to house 8 of the actuator boxes. I've taken dimensions and given them to Tessa so that she can model a new one to house the new actuator boxes.
+* Cleaned up a lot of the hardware I've been given over the course of the project. I'll be returning quite a bit to the office sometime this week. I will also pick up a few things when I go to the office like the remaining ankle bracelets, the vest to house the actuator boxes, etc.
