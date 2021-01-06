@@ -62,3 +62,11 @@
 
 #### NEXT STEPS
 > * Test actuators on respective places on body to test accuracy and efficacy. 
+
+## 1/5/2021
+> * Met with Terry and Steve in the hospital 
+> * Got dongle for EyeLink software
+> * Going to attempt to create experiment builder file
+> * Attempting to write serial information to COMM port on windows
+> > * Much easier on linux
+> * Spent pretty much the entire day looking up libraries
