@@ -76,3 +76,5 @@
 > * Simple function tested to turn on/off the built in LED on the feather
 > > * Next step -> embed into eye tracking code
 > * Just figured out eye tracker is coded in C, not C++. Can't even use objects for serial ports. Stuck now
+> * Stopping for day, looking for an efficient way to either convert C++ to C code or use C to communicate with ports
+> > * May use the command line to send args, but will be less efficient
