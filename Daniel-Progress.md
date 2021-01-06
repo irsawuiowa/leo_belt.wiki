@@ -70,3 +70,8 @@
 > * Attempting to write serial information to COMM port on windows
 > > * Much easier on linux
 > * Spent pretty much the entire day looking up libraries
+
+## 1/6/2021
+> * Figured out how to write to serial ports on windows
+> * Simple function tested to turn on/off the built in LED on the feather
+> > * Next step -> embed into eye tracking code
