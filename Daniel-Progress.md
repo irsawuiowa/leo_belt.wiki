@@ -75,3 +75,4 @@
 > * Figured out how to write to serial ports on windows
 > * Simple function tested to turn on/off the built in LED on the feather
 > > * Next step -> embed into eye tracking code
+> * Just figured out eye tracker is coded in C, not C++. Can't even use objects for serial ports. Stuck now
