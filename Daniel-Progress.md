@@ -78,3 +78,11 @@
 > * Just figured out eye tracker is coded in C, not C++. Can't even use objects for serial ports. Stuck now
 > * Stopping for day, looking for an efficient way to either convert C++ to C code or use C to communicate with ports
 > > * May use the command line to send args, but will be less efficient
+
+## 1/6/2021
+> * Serial communication to the feather thru COMM works!
+> * Able to send generic signal to power on the built in LED light
+> > * For experimentation purposes, I am leaving the signal as digital instead of analog, since no depth in shapes on screen
+> * Looking for documentation on eye tracker code to grab pixel values of shapes. Not having any luck with that at the moment.
+> * Current progress: Serial signal turns on LED on feather every time a shape appears on the screen (now we need logic behind it).
+
