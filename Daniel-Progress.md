@@ -86,3 +86,8 @@
 > * Looking for documentation on eye tracker code to grab pixel values of shapes. Not having any luck with that at the moment.
 > * Current progress: Serial signal turns on LED on feather every time a shape appears on the screen (now we need logic behind it).
 
+## 1/8/2021
+> * Serial communication now has logic backed to it
+> * It now actually takes in bytes and processes them instead of just a dummy function detecting an arbitrary signal from the computer
+> * We now have a link from windows -> master feather, which will communicated with slave feathers
+> * Next is to take Dennis's ESP-NOW feather code and make it work with the windows machine using my COMM port code. 
