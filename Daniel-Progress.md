@@ -91,3 +91,4 @@
 > * It now actually takes in bytes and processes them instead of just a dummy function detecting an arbitrary signal from the computer
 > * We now have a link from windows -> master feather, which will communicated with slave feathers
 > * Next is to take Dennis's ESP-NOW feather code and make it work with the windows machine using my COMM port code. 
+> * UPDATE: Dennis's ESP-NOW feather code works with my COMM code for the master, but we are debugging the slave still.
