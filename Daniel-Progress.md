@@ -98,3 +98,4 @@
 > * User can input an integer of which feather to buzz in visual studio and the corresponding feather will buzz at 5V intensity
 > * Next step is to (again) figure out how to embed this in the main EyeLink code for testing.
 > > * Possibly get in contact with Riley (I believe he made the code) to learn what functions and variables mean.
+> * Leaving for the day with a working eye tracker code, and a working esp-now windows code. Need to merge after contact with Riley. 
