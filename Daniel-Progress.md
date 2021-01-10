@@ -1,15 +1,3 @@
-##PROGRESS TO DATE:
-> * Configured Raspberry Pi
-> * Got realsense viewer to load on pi
-> * Imported SDK on the raspberry pi and figured out how to link libraries to our main program and prototype
-> * Attempted (long time) bluetooth communication on raspberry pi and got a functional, but very inefficient program to control 7 feathers from the pi
-> * Found out how to flash code to the HUZZAH ESP32 Feather through Arduino and installed 3rd party drivers. 
-> * Tested power supply lifetime and performed CPU stress test with our software running.
-> * Linked our main program to necessary GUI libraries
-> * Figured out eye tracker software and got it to load and show shapes to screen
-> * Got license key and necessary SDK from SR-support (EyeLink company) to prototype eye tracker software
-> * Got ESP-NOW to work on windows, and opened the door to serial communication through hardware COMM ports.
-> > *This is used for testing with the eye tracker
 
 ## Bluetooth Progress
 > * Bluetooth was a huge pain, considering how little documentation there is on libraries for rf communication
@@ -112,3 +100,19 @@
 > * Next step is to (again) figure out how to embed this in the main EyeLink code for testing.
 > > * Possibly get in contact with Riley (I believe he made the code) to learn what functions and variables mean.
 > * Leaving for the day with a working eye tracker code, and a working esp-now windows code. Need to merge after contact with Riley. 
+
+
+
+## PROGRESS TO DATE:
+> * Configured Raspberry Pi
+> * Got realsense viewer to load on pi
+> * Imported SDK on the raspberry pi and figured out how to link libraries to our main program and prototype
+> * Attempted (long time) bluetooth communication on raspberry pi and got a functional, but very inefficient program to control 7 feathers from the pi
+> * Found out how to flash code to the HUZZAH ESP32 Feather through Arduino and installed 3rd party drivers. 
+> * Tested power supply lifetime and performed CPU stress test with our software running.
+> * Linked our main program to necessary GUI libraries
+> * Figured out eye tracker software and got it to load and show shapes to screen
+> * Got license key and necessary SDK from SR-support (EyeLink company) to prototype eye tracker software
+> * Got ESP-NOW to work on windows, and opened the door to serial communication through hardware COMM ports.
+> > *This is used for testing with the eye tracker
+
