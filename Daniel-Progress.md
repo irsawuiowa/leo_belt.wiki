@@ -114,5 +114,5 @@
 > * Figured out eye tracker software and got it to load and show shapes to screen
 > * Got license key and necessary SDK from SR-support (EyeLink company) to prototype eye tracker software
 > * Got ESP-NOW to work on windows, and opened the door to serial communication through hardware COMM ports.
-> > *This is used for testing with the eye tracker
+> > * This is used for testing with the eye tracker
 
