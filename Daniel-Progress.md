@@ -92,3 +92,9 @@
 > * We now have a link from windows -> master feather, which will communicated with slave feathers
 > * Next is to take Dennis's ESP-NOW feather code and make it work with the windows machine using my COMM port code. 
 > * UPDATE: Dennis's ESP-NOW feather code works with my COMM code for the master, but we are debugging the slave still.
+
+# 1/10/2021
+> * Windows ESP-NOW functionality is 100% complete. 
+> * User can input an integer of which feather to buzz in visual studio and the corresponding feather will buzz at 5V intensity
+> * Next step is to (again) figure out how to embed this in the main EyeLink code for testing.
+> > * Possibly get in contact with Riley (I believe he made the code) to learn what functions and variables mean.
