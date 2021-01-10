@@ -165,3 +165,27 @@
 * I've been in contact with Tyler Bell regarding the realsense library
 * I realized that the old project had a convenient carrying case to house 8 of the actuator boxes. I've taken dimensions and given them to Tessa so that she can model a new one to house the new actuator boxes.
 * Cleaned up a lot of the hardware I've been given over the course of the project. I'll be returning quite a bit to the office sometime this week. I will also pick up a few things when I go to the office like the remaining ankle bracelets, the vest to house the actuator boxes, etc.
+
+# 1/6/2020
+* Starting work on putting all of the pieces together.. First step is to merge the old project with the new project. Adding the serial stuff into the new gui stuff.
+    * Why are there always so many library conflictions?
+    * Fixed them.
+
+# 1/7/2020
+* Now that the serial communication works with the new project I am going to start out with two feathers. I will have to quadrants, left and right, that correspond to feather 1 and 2. There will be two intensities: on and off.
+    * I want to take this one step at a time. I could immediately add functionality for 8 feathers for 255 intensities, but it would be SUPER difficult to try to test accuracy and for debugging.
+* It seems the boxes are a bit slow in changing intensities. I'm not sure how I would find a quantifiable number for that, but it just *seems* slow. 
+
+# 1/8/2020
+* Trying to fix the laggy bluetooth today
+    * So I guess it was my serial communication that was the iffy part. I increased the baud rate and adjusted a few other things and it seems to be speedy!
+
+# 1/9/2020
+* Two quadrants with on/off seems to work great! Going to do varying intensity now.
+* As of now there are 7 intensities, including an off intensity. If an object is further than 2 meters, then the feather will not vibrate. The intensity increases down to 0 meters away. These numbers are subject to change, but they work great for now!
+
+# Meeting Monday 1/11/2021
+* Tessa will join us next week for meetings (potentially). She will have to get her work schedule figured out. Now would be a good time to look forward at this semester and determine a new time that won't conflict with our new schedules.
+* This week I worked on putting all the pieces together. At the time of writing this two feathers work super well. They're quick and accurate. I'm waiting to see what Tessa and Daniel say when they run it then I will expand to 8 of them. 
+* The guy who helped me last weekend did not have time this weekend. He also said that he would not be a person of contact (just doesn't want anything extra on his plate).
+* I'll update for Tessa -> I asked her to make a 3D model of a holding container for 8 feather boxes and she completed that this week. I believe she also started designing the box to contain the RPi, master feather, etc. She also showed interest in designing the GUI (phone or LCD.. she'll report back to us with her findings)
