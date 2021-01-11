@@ -184,6 +184,14 @@
 * Two quadrants with on/off seems to work great! Going to do varying intensity now.
 * As of now there are 7 intensities, including an off intensity. If an object is further than 2 meters, then the feather will not vibrate. The intensity increases down to 0 meters away. These numbers are subject to change, but they work great for now!
 
+# 1/10/2020
+* Danny confirmed that the program works well with two feathers and has given the go ahead for expanding to more.
+
+# 1/11/2020
+* Today could be the day! I just got 4 quadrants working perfectly. I'm going to try for all 8 quadrants now.
+* All 8 quadrants are working!!! WOOOOOOOOO!!!!!
+
+
 # Meeting Monday 1/11/2021
 * Tessa will join us next week for meetings (potentially). She will have to get her work schedule figured out. Now would be a good time to look forward at this semester and determine a new time that won't conflict with our new schedules.
 * This week I worked on putting all the pieces together. At the time of writing this two feathers work super well. They're quick and accurate. I'm waiting to see what Tessa and Daniel say when they run it then I will expand to 8 of them. 
