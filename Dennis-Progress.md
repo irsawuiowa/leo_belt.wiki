@@ -197,3 +197,4 @@
 * This week I worked on putting all the pieces together. At the time of writing this two feathers work super well. They're quick and accurate. I'm waiting to see what Tessa and Daniel say when they run it then I will expand to 8 of them. 
 * The guy who helped me last weekend did not have time this weekend. He also said that he would not be a person of contact (just doesn't want anything extra on his plate).
 * I'll update for Tessa -> I asked her to make a 3D model of a holding container for 8 feather boxes and she completed that this week. I believe she also started designing the box to contain the RPi, master feather, etc. She also showed interest in designing the GUI (phone or LCD.. she'll report back to us with her findings)
+* It's working!!!!
