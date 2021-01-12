@@ -102,7 +102,11 @@
 > * Tested Dennis's ESP-NOW code on pi, works
 > * Leaving for the day with a working eye tracker code, and a working esp-now windows code. Need to merge after contact with Riley. 
 
-
+# 1/12/2021
+> * Talking extensively with SR support on a good approach to our problem with the eye tracker
+> * Learning the experiment builder software to create new experiments
+> * So far I have found out how to make multiple trials that display shapes to the screen. 
+> * SR support says there is a way to extract pixel values to buzz corresponding microcontroller straight off of their applications
 
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
