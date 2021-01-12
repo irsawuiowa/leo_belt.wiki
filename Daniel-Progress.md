@@ -106,7 +106,7 @@
 > * Talking extensively with SR support on a good approach to our problem with the eye tracker
 > * Learning the experiment builder software to create new experiments
 > * So far I have found out how to make multiple trials that display shapes to the screen. 
-> * SR support says there is a way to extract pixel values to buzz corresponding microcontroller straight off of their applications
+> * SR support says there is a way to extract pixel values for my program straight off of their applications
 
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
