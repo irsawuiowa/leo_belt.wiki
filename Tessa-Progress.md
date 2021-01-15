@@ -14,7 +14,8 @@
 ## 1/15/2021
 * Set up pi
      * Step 1: Downloading `Raspberry Pi OS with Desktop and Recommended Software` takes approximately 20 minutes depending on internet speed
-          * Where should this software be saved? It looks like it downloads as a zip file?
-     * missing SD card and SD card reader
+          * Where should this software be saved? It looks like it downloads as a zip folder containing a Disc Image File?
+     * Step 2: 
+          * missing SD card and SD card reader
 
 
