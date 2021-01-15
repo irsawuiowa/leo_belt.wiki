@@ -5,7 +5,12 @@
     * Discussed game plan for Bluetooth
     * Downloaded VNC viewer and connected to Danny's pi
     * Got a tutorial using Linux command window
-* TODO: Research how to send an analog-write signal via Bluetooth
+## 1/05/2021
+* Designed holder for feather boxes
+
+## 1/06/2021
+* Quick research on LCD vs phone app GUI
+
 
 
 
