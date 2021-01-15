@@ -11,6 +11,6 @@
 ## 1/06/2021
 * Quick research on LCD vs phone app GUI
 
-
-
+## 1/15/2021
+* Set up pi and camera system
 
