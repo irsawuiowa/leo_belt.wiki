@@ -12,5 +12,8 @@
 * Quick research on LCD vs phone app GUI
 
 ## 1/15/2021
-* Set up pi and camera system
+* Set up pi
+     * downloading Raspberry Pi OS with Desktop and Recommended Software takes approximately 20 minutes depending on internet !!
+     * 
+
 
