@@ -17,5 +17,8 @@
           * Where should this software be saved? It looks like it downloads as a zip folder containing a Disc Image File?
      * Step 2: Etcher is a quick, easy download and install. It only took about one minute.
           * Missing SD card and SD card reader
+* GUI
+     * We could create a GUI on the Pi and access it via VNC on an external device such as a computer, mobile phone, etc
+          * This would probably be easiest in Python using either Tkinter or QT, or Swing if we wanted to use Java
 
 
