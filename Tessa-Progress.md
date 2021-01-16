@@ -17,7 +17,7 @@
           * Does this need to be saved somewhere special to be used in Step 2?
      * Step 2: Etcher is a quick, easy download and install. It only took about one minute.
           * Does the zip folder from Step 1 need to be uncompressed to access the disc image file?
-          * ~Missing SD card and SD card reader~
+          * Missing SD card and SD card reader right now
 * GUI
      * We could create a GUI on the Pi and access it via VNC on an external device such as a computer, mobile phone, etc
           * This would probably be easiest in Python using either Tkinter or QT, or Swing if we wanted to use Java
