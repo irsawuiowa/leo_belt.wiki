@@ -21,5 +21,5 @@
      * We could create a GUI on the Pi and access it via VNC on an external device such as a computer, mobile phone, etc
           * This would probably be easiest in Python using either Tkinter or QT, or Swing if we wanted to use Java
      * We could create a GUI on the Pi using PyGame and use an LCD
-          * [https://pygame-gui.readthedocs.io/en/latest/quick_start.html](This guide) looks helpful if this was the route we wanted to pursue
+          * [This guide](https://pygame-gui.readthedocs.io/en/latest/quick_start.html) looks helpful if this was the route we wanted to pursue
 
