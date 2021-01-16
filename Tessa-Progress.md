@@ -14,9 +14,10 @@
 ## 1/15/2021
 * Set up pi
      * Step 1: Downloading `Raspberry Pi OS with Desktop and Recommended Software` takes approximately 20 minutes depending on internet speed
-          * Where should this software be saved? It looks like it downloads as a zip folder containing a Disc Image File?
+          * Does this need to be saved somewhere special to be used in Step 2?
      * Step 2: Etcher is a quick, easy download and install. It only took about one minute.
-          * Missing SD card and SD card reader
+          * Does the zip folder from Step 1 need to be uncompressed to access the disc image file?
+          * ~Missing SD card and SD card reader~
 * GUI
      * We could create a GUI on the Pi and access it via VNC on an external device such as a computer, mobile phone, etc
           * This would probably be easiest in Python using either Tkinter or QT, or Swing if we wanted to use Java
