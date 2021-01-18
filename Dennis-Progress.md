@@ -203,3 +203,21 @@
 * I'll update for Tessa -> I asked her to make a 3D model of a holding container for 8 feather boxes and she completed that this week. I believe she also started designing the box to contain the RPi, master feather, etc. She also showed interest in designing the GUI (phone or LCD.. she'll report back to us with her findings)
 * It's working!!!!'
 * Going forward: I'm going to start printing boxes this week along with soldering a pushbutton switch to each one. I'm also going to go back and clean up the code a bit. There's a lot of commented code that can be done away with. I'm also going to start looking at documentation and updating that.
+
+# 1/12/2021
+* Cleaned up some of the code. Added comments and clarifications
+
+# 1/13/2021
+* Removed unnecessary libraries. I've barely dented it, but it's going to drive me crazy passing on a project with hundreds of libraries when it only utilizes ~30. It's just confusing for the next group.
+* Went to the office and picked up components. I now have the shirt with pockets so I should be able to put the apparatus together and test it out.
+
+# 1/14/2021
+* Continued removing libraries.
+
+# 1/15/2021
+* Continued removing libraries.
+
+# 1/18/2021
+* Submitted order for the new pushbuttons. There's some pushbuttons that I got from the office too and I will have to make the decision as to which one should be used. 
+* Designed new feather box with hole in it for pushbutton to go.
+
