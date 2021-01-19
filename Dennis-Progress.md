@@ -221,11 +221,11 @@
 * Submitted order for the new pushbuttons. There's some pushbuttons that I got from the office too and I will have to make the decision as to which one should be used. 
 * Designed new feather box with hole in it for pushbutton to go.
 * Realizing I'm going to have a lot of design iterations for this feather box
-    * Mark 1: Simply the first box that is based off the old design
-    * Mark 2: Changed tolerances for the lid so as to get a better press fit.
+    * M1: Simply the first box that is based off the old design
+    * M2: Changed tolerances for the lid so as to get a better press fit.
 
 # 1/19/2021
-* Starting mark 3
-    * Mark 3: Drastically reduced total volume of the box. This is an issue, especially with the ankle sleeves as mark 1 will not fit in them. I also received the 8 pushbuttons from the eshop today so mark 3 also contains a place for me to install them. 
-> Sidenote: the original cost of mark 1 to be printed at the eshop was ~$9. The cost to print mark 3 at home is $0.34.
+* Starting M3
+    * M3: Drastically reduced total volume of the box. This is an issue, especially with the ankle sleeves as mark 1 will not fit in them. I also received the 8 pushbuttons from the eshop today so M3 also contains a place for me to install them. 
+> Sidenote: the original cost of mark 1 to be printed at the eshop was ~$9. The cost to print M3 at home is $0.34.
 
