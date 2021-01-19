@@ -220,4 +220,3 @@
 # 1/18/2021
 * Submitted order for the new pushbuttons. There's some pushbuttons that I got from the office too and I will have to make the decision as to which one should be used. 
 * Designed new feather box with hole in it for pushbutton to go.
-
