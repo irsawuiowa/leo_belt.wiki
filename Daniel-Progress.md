@@ -111,6 +111,13 @@
 ## 1/18/2021
 > * Found delay in master code for the espnow code that was causing major issues in the eye tracker. 
 
+## 1/19/2021
+> * Got the feathers to buzz corresponding to which shape shows up on the screen
+> * Used old code by Riley, and adding a bunch of functions to serve as the bridge between his code and our ESP-NOW code. 
+> * Bug with the top left corner of the screen at the moment. 
+> * This code will work with the eye tracker (supposedly by his comments on the code)
+> * Need to schedule a visit with Mitch to test the eye tracker with my software, so far it is looking good!
+
 
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
@@ -124,3 +131,4 @@
 > * Got license key and necessary SDK from SR-support (EyeLink company) to prototype eye tracker software
 > * Got ESP-NOW to work on windows, and opened the door to serial communication through hardware COMM ports.
 > > * This is used for testing with the eye tracker
+> * Developed Eye Tracker Program to send signals to micro controllers based on which position shapes appear on a screen
