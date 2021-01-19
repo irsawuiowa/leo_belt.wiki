@@ -94,7 +94,7 @@
 > * Next is to take Dennis's ESP-NOW feather code and make it work with the windows machine using my COMM port code. 
 > * UPDATE: Dennis's ESP-NOW feather code works with my COMM code for the master, but we are debugging the slave still.
 
-# 1/10/2021
+## 1/10/2021
 > * Windows ESP-NOW functionality is 100% complete. 
 > * User can input an integer of which feather to buzz in visual studio and the corresponding feather will buzz at 5V intensity
 > * Next step is to (again) figure out how to embed this in the main EyeLink code for testing.
@@ -102,11 +102,15 @@
 > * Tested Dennis's ESP-NOW code on pi, works
 > * Leaving for the day with a working eye tracker code, and a working esp-now windows code. Need to merge after contact with Riley. 
 
-# 1/12/2021
+## 1/12/2021
 > * Talking extensively with SR support on a good approach to our problem with the eye tracker
 > * Learning the experiment builder software to create new experiments
 > * So far I have found out how to make multiple trials that display shapes to the screen. 
 > * SR support says there is a way to extract pixel values for my program straight off of their applications
+
+## 1/18/2021
+> * Found delay in master code for the espnow code that was causing major issues in the eye tracker. 
+
 
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
@@ -120,4 +124,3 @@
 > * Got license key and necessary SDK from SR-support (EyeLink company) to prototype eye tracker software
 > * Got ESP-NOW to work on windows, and opened the door to serial communication through hardware COMM ports.
 > > * This is used for testing with the eye tracker
-
