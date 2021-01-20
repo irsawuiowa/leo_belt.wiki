@@ -230,6 +230,10 @@
     * M3: Box needs to be ~3-5mm longer. The battery currently only fits at an angle. The place for the USB to be plugged in also needs to be shifted to one side and the place for the button needs to be shifted to the other side.
 * Starting M4
     * M4: USB port and pushbutton hole are not centered and are on opposite sides of the same face. The USB port has been moved up. The entirety of the box is 3mm longer.
-    * M4: 
+    * M4: It turned out almost perfect. I had not accounted for the button being placed in the box to affect how the lid fit.
 > Sidenote: the original cost of mark 1 to be printed at the eshop was ~$9. The cost to print M3 at home is $0.34.
+
+# 1/20/2021
+* Starting M5
+    * M5: The only thing changing with M5 is the lid. I'm removing part of the press fit to allow for space where the button will be.
 
