@@ -236,4 +236,7 @@
 # 1/20/2021
 * Starting M5
     * M5: The only thing changing with M5 is the lid. I'm removing part of the press fit to allow for space where the button will be.
+    * M5: Looks good! 
+* I just soldered the pushbutton to the battery and assembled the enclosure and it all works and look good. We now have one feather box officially done!
+
 
