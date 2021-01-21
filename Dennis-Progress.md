@@ -241,4 +241,4 @@
 
 # 1/21/2021
 * I've been having trouble with the 3D printer since I got the first box assembled and have not had a successful print since. I'm going to continue diagnosing issues. It's difficult because my prints are getting ~70% done before messing up so debugging the issue is both time intensive and wastes a lot of material.
-
+* Printer issues seem to be fixed. Second box is done.
