@@ -25,14 +25,14 @@
           * [This guide](https://pygame-gui.readthedocs.io/en/latest/quick_start.html) looks helpful if this was the route we wanted to pursue
 
 ## 1/18/2021
-     * Picked up microSD card reader from Danny
+* Picked up microSD card reader from Danny
 
 ## 1/20/2021
-     * Picked up microSD card from Engineering Library
+* Picked up microSD card from Engineering Library
 
 ## 1/22/2021
-     * Met with Danny to discuss project for senior design
-          * Possibly add power button to main pi box?
-          * Design pi box -- needs to have pi, power supply, master feather, camera
-     * Step 2: complete!
-          * First time running step 2, the flash failed... It might have been my own fault for not unzipping the raspio file and saving the image file somewhere else...?
+* Met with Danny to discuss project for senior design
+     * Possibly add power button to main pi box?
+     * Design pi box -- needs to have pi, power supply, master feather, camera
+* Step 2: complete!
+     * First time running step 2, the flash failed... It might have been my own fault for not unzipping the raspio file and saving the image file somewhere else...?
