@@ -3,13 +3,18 @@
 > The higher up the objective is, the more important it is.
 
 * Eye-tracker simulation code -- DANNY
+
 * on/off of vibrators system
     * Once we get feather boxes designed, solder pushbutton switch to the feather
+
 * User interface ????  Set distance, on/off, infra-red vs other modes?
+
 * charging/feedback monitor system?
     * Possibly in the GUI?
+
 * Pi case carrying
     * 3D printing? -- Tessa
+    * Create power switch for host system
 
 * Update "Setting up real-sense on windows"
     * Dennis 
