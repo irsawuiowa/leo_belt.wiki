@@ -118,6 +118,10 @@
 > * This code will work with the eye tracker (supposedly by his comments on the code)
 > * Need to schedule a visit with Mitch to test the eye tracker with my software, so far it is looking good!
 
+## 1/22/2021
+> * Got Tessa up to speed on the project and brainstormed ideas for future additions to the prototype
+> * Tessa will be in charge of creating the host computer box as well as creating a power switch for the host
+>  > * Worried about safe shutdown process of the pi 
 
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
