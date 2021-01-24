@@ -41,6 +41,8 @@
 * Step 5: straightforward 
 * Step 6: add a note on what indicates if the pi has booted successfully
      * what do the red/green lights mean?
-     * the power supply seems to have a _**very**_ loose grip in the port on the pi
+     * the power supply seems to have a _pretty_ loose grip in the port on the pi
           * sometimes both red and green turn off, sometimes the red light will be on with the green light on/flickering/blinking/off?
 
+* Step 7: Keep getting "PuTTy Fatal Error - No supported authentication methods available (server sent: publickey)"
+     * having trouble getting the pi to stay connected to power and green ACT led illuminated... power port is not tight enough to hold solid connection
