@@ -244,3 +244,9 @@
 * Printer issues seem to be fixed. Second box is done.
 * Can confirm 5 hours later the printer is still fixed. Should be able to have 6 boxes completed today.
 
+# 1/23/2021
+* Continuing prints.. Continuing to have some issues but we're up to 5 boxes complete.
+
+# 1/24/2021
+* Completed a full set of 8 boxes. Going to print the holder for the boxes now. 
+
