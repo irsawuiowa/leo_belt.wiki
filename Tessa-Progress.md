@@ -35,4 +35,12 @@
      * Possibly add power button to main pi box?
      * Design pi box -- needs to have pi, power supply, master feather, camera
 * Step 2: complete!
-     * First time running step 2, the flash failed... It might have been my own fault for not unzipping the raspio file and saving the image file somewhere else...?
+     * First time running step 2, the flash failed... It might have been my own fault for not unzipping the raspio file and saving the image file somewhere else...? Maybe note this in Step 1
+* Step 3: "Open Notepad. Add _one single whitespace_ to the file. Save to "boot" as **All File Types** named **ssh**
+* Step 4: same note as Step 3, just an order thing in my opinion
+* Step 5: straightforward 
+* Step 6: add a note on what indicates if the pi has booted successfully
+     * what do the red/green lights mean?
+     * the power supply seems to have a _**very**_ loose grip in the port on the pi
+          * sometimes both red and green turn off, sometimes the red light will be on with the green light on/flickering/blinking/off?
+
