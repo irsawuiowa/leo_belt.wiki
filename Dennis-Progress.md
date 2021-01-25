@@ -248,5 +248,15 @@
 * Continuing prints.. Continuing to have some issues but we're up to 5 boxes complete.
 
 # 1/24/2021
-* Completed a full set of 8 boxes. Going to print the holder for the boxes now. 
+* Completed a full set of 8 boxes. 
+* Had to redesign the box holder using Tessa's previous design to better fit the new boxes. Going to print the holder for the boxes now. 
+
+# 1/25/2021
+* Holder for the boxes just finished the 17 hour print and it works great.
+
+# Meeting 1/25/2021
+* Last week was mainly cleaning up code and libraries
+* This week has been designing and printing the new feather boxes. It took 5 design iterations to get to the one that I went with, but it's primary focus is reduction in volume. The original box was huge and wouldn't even fit in the ankle bracelets. The new design is about half the volume and fits in the ankle bracelet. New box has on/off button, but no power indication so that is something to think about for the future.
+* Also printed the box holder. Had to make modifications to Tessa's original box holder to adjust for the new boxes, but it was easy since she had already completed it.
+* Going forward: I won't be working a whole lot this week. I went over 40 this past week so it will even out this week. I can start looking into/doing whatever needs to be done. 
 
