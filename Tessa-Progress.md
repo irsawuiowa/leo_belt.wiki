@@ -47,3 +47,12 @@
 * Step 7: Keep getting "PuTTy Fatal Error - No supported authentication methods available (server sent: publickey)"
      * having trouble getting the pi to stay connected to power and green ACT led illuminated... power port is not tight enough to hold solid connection
      * ![](https://virtual-hike.com/wp-content/uploads/2014/07/putty-error1.png)
+
+## 1/23/2021
+* Power supply for pi is wack :/
+
+## 1/26/2021 
+* Ordered new power supply from e-shop
+
+## 1/28/2021
+* New power supply is good!
