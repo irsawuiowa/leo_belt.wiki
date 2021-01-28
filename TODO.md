@@ -8,6 +8,7 @@
     * Once we get feather boxes designed, solder pushbutton switch to the feather
 
 * User interface ????  Set distance, on/off, infra-red vs other modes?
+ -- Tessa
 
 * charging/feedback monitor system?
     * Possibly in the GUI?
