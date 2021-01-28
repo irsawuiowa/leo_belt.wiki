@@ -83,3 +83,12 @@
 * Tessa is going to be doing 3D modeling stuff (Won't start working until after the new year's)
     * Contingent on whether we are using battery monitoring hardware (that we have in our posession)
 * Potential upgrade to enclosure for RPI, camera and battery
+
+# Weekly Standup 1/28/2020
+* Tessa received charger from the eshop and it works well. Tessa will continue to work on getting her RPi up and running.
+* Dennis is taking a small break this week due to going over hours last week. He might work on the problem of displaying depth of a quadrant by changing the color.
+* We have our first standup with the faculty on Tuesday. 
+    * On Tuesday we will update them with the status of our project. Basically, all of the requirements due by the end of the semester are done, but we are not going to stop. We plan on continuing to work on the project and implement new features until the end.
+    * We should start a google doc for the status update that we need to turn in prior to meeting.
+    * We should be very explicit in what each member is doing now and plans to accomplish so that they aren't questioning work distribution.
+* We should meet again when Danny is available to write the status update. 
