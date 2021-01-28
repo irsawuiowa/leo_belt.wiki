@@ -56,3 +56,4 @@
 
 ## 1/28/2021
 * New power supply is good!
+* Still having significant issues with PuTTy... :/
