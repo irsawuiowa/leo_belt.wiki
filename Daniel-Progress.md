@@ -123,6 +123,10 @@
 > * Tessa will be in charge of creating the host computer box as well as creating a power switch for the host
 >  > * Worried about safe shutdown process of the pi 
 
+## 1/31/2021
+> * Updated some information on the raspberry pi configuration guide 
+> * * This was because there is an outdated process that is no longer needed to save the user time
+
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
 > * Got realsense viewer to load on pi
