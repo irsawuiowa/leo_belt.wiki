@@ -64,4 +64,15 @@
 
 ## 1/31/2021
 * Tips from Danny saved me some struggles. No need for PuTTy after all so perhaps we should update the 'Setting Up Raspberry Pi' page for future reference
-* 
+* Steps 8 and 9 are good
+* Step 10: `Resolution` is in `Display Options`
+     * Perhaps add a note of when to click **Finish** and **Yes** _Reboot pi_ in the raspi-config window
+* Already have VNC viewer downloaded....
+* **mypi.local** never worked!
+     * **What did work:** typing in the pi's IP address that was shown in the command window into the **Connect** address bar
+     * Do I change or leave the default username and password???
+
+#### Setting up Intel Realsense
+     * after updating, upgrading and installing dependencies and tools, I got a message about using 81% of disc space and do I want to continue? I clicked yes?
+     * Successfully expanded file system and rebooted
+     * `sudo vi /etc/dphys-swapfile` what the heck do I do after I type this???
