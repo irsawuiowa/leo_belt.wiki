@@ -57,3 +57,10 @@
 ## 1/28/2021
 * New power supply is good!
 * Still having significant issues with PuTTy... :/
+
+## 1/29/2021
+* Editing wifi network from 5GHz to a 2.4GHz did not fix anything
+* I am thinking I will just completely restart the Pi Setup procedure...
+
+## 1/31/2021
+* Restarting Setup procedure for Pi
