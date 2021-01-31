@@ -76,5 +76,7 @@
 * after updating, upgrading and installing dependencies and tools, I got a message about using 81% of disc space and do I want to continue? I clicked yes?
 * Successfully expanded file system and rebooted
 * `sudo vi /etc/dphys-swapfile` what the heck do I do after I type this???
-     * `sudo nano /etc/dphys-swapfile` change _'SWAP_FILE'_ from 100 to 2048 then enter then ctrl+o, enter then ctrl+x and boom, done
-* 
+     * `sudo nano /etc/dphys-swapfile` change _SWAP_FILE_ from 100 to 2048 then enter then ctrl+o, enter then ctrl+x and boom, done
+* Now confused about how to edit _.bashrc_ file. Where do I find this file and how do I edit it??
+* **Adding in queues to indicate when instructions have been completed successfully or not is very necessary**
+
