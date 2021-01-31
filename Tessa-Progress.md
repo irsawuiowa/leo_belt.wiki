@@ -63,4 +63,5 @@
 * I am thinking I will just completely restart the Pi Setup procedure...
 
 ## 1/31/2021
-* Restarting Setup procedure for Pi
+* Tips from Danny saved me some struggles. No need for PuTTy after all so perhaps we should update the 'Setting Up Raspberry Pi' page for future reference
+* 
