@@ -76,3 +76,5 @@
 * after updating, upgrading and installing dependencies and tools, I got a message about using 81% of disc space and do I want to continue? I clicked yes?
 * Successfully expanded file system and rebooted
 * `sudo vi /etc/dphys-swapfile` what the heck do I do after I type this???
+     * `sudo nano /etc/dphys-swapfile` change _'SWAP_FILE'_ from 100 to 2048 then enter then ctrl+o, enter then ctrl+x and boom, done
+* 
