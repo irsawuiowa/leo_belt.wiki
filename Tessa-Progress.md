@@ -73,6 +73,6 @@
      * Do I change or leave the default username and password???
 
 #### Setting up Intel Realsense
-     * after updating, upgrading and installing dependencies and tools, I got a message about using 81% of disc space and do I want to continue? I clicked yes?
-     * Successfully expanded file system and rebooted
-     * `sudo vi /etc/dphys-swapfile` what the heck do I do after I type this???
+* after updating, upgrading and installing dependencies and tools, I got a message about using 81% of disc space and do I want to continue? I clicked yes?
+* Successfully expanded file system and rebooted
+* `sudo vi /etc/dphys-swapfile` what the heck do I do after I type this???
