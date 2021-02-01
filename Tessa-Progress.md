@@ -78,5 +78,9 @@
 * `sudo vi /etc/dphys-swapfile` what the heck do I do after I type this???
      * `sudo nano /etc/dphys-swapfile` change _SWAP_FILE_ from 100 to 2048 then enter then ctrl+o, enter then ctrl+x and boom, done
 * Now confused about how to edit _.bashrc_ file. Where do I find this file and how do I edit it??
-* **Adding in queues to indicate when instructions have been completed successfully or not is very necessary**
+     * `sudo nano /.bashrc` in terminal to add that line to the path
+     * after adding line, ctrl+x to exit, yes save and edit file
+#### Installation
+* 
+* **Adding in queues to indicate when instructions have been completed successfully or not would be very helpful**
 
