@@ -127,6 +127,11 @@
 > * Updated some information on the raspberry pi configuration guide 
 > * * This was because there is an outdated process that is no longer needed to save the user time
 
+## 2/2/2021
+> * Starting researching how to apply two cameras on to the pi for a wider FOV
+> * Waiting until I am back until Iowa City for results on eye tracker success
+
+
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
 > * Got realsense viewer to load on pi
