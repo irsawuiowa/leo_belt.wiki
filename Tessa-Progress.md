@@ -81,6 +81,16 @@
      * `sudo nano /.bashrc` in terminal to add that line to the path
      * after adding line, ctrl+x to exit, yes save and edit file
 #### Installation
-* 
+*
 * **Adding in queues to indicate when instructions have been completed successfully or not would be very helpful**
 
+# 2/4/2021
+* Picked up camera from Dennis
+* Emailed Terry and Steve about UI specs -- more discussion on this in Monday's meeting
+
+# 2/6/2021
+* Edits to project proposal and Gantt chart
+
+# 2/7/2021
+* Should I have gone through the "Welcome to Raspberry Pi" setup window when I first setup my pi? This window has been there since day 1 but I just today went through it for it to do the language, location and wifi setup as well as software downloads and installation
+*
