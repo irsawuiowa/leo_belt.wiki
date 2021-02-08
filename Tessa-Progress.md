@@ -81,7 +81,10 @@
      * `sudo nano /.bashrc` in terminal to add that line to the path
      * after adding line, ctrl+x to exit, yes save and edit file
 #### Installation
-*
+* python3 setup.py test --cpp_implementation
+     * FAILED (failures=1, skipped=10) Test failed: <unittest.runner.TextTestResult run=821 errors=0 failures=1>
+* Installing additional libraries had an error "You must put some 'source' URIs in your sources.list"
+     * fixed by `sudo nano /etc/apt/sources.list`, uncomment `deb-src` lines and following command line with `sudo apt-get update`
 * **Adding in queues to indicate when instructions have been completed successfully or not would be very helpful**
 
 # 2/4/2021
