@@ -96,4 +96,10 @@
 
 # 2/7/2021
 * Should I have gone through the "Welcome to Raspberry Pi" setup window when I first setup my pi? This window has been there since day 1 but I just today went through it for it to do the language, location and wifi setup as well as software downloads and installation
-*
+* I don't think I cloned the github correctly to my pi... I will need help fixing that probably
+* Camera is set up and RealSense Viewer works
+     * New software update installed
+     * How should the camera settings be configured? How do you get the camera view to show up in RealSense Viewer?
+          * jk I figured it out... 2D vs 3D rendering
+
+
