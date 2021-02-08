@@ -260,3 +260,21 @@
 * Also printed the box holder. Had to make modifications to Tessa's original box holder to adjust for the new boxes, but it was easy since she had already completed it.
 * Going forward: I won't be working a whole lot this week. I went over 40 this past week so it will even out this week. I can start looking into/doing whatever needs to be done. 
 
+# 2/2/2021
+* Completely read through all of Imgui.h and took notes along the way
+* Going to read through all setup procedures and general tips on the wiki tomorrow
+
+# 2/3/2021
+* Went through all documentation and setup guide for new project
+* Created a new project (completely independent from LEO) and practiced displaying some UI elements on it
+
+# 2/4/2021
+* Continued working on this new project
+    * I think I have a good understanding of how this library works and the pre-requisites to display UI elements and graphical images
+* Looking into exactly how the streamed data from the camera is displayed using the library
+
+# 2/5/2021
+* Still confused as to how the SDK 2.0 plays with the Imgui.h library to display processed data. I've gone through all source code, but I'm still having trouble
+* Found a helpful thread on the forums where an Intel dev tries to explain it. Still not making total sense to me. I do think I'm narrowing down where the issue might be from. 
+
+
