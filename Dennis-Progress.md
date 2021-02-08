@@ -277,4 +277,16 @@
 * Still confused as to how the SDK 2.0 plays with the Imgui.h library to display processed data. I've gone through all source code, but I'm still having trouble
 * Found a helpful thread on the forums where an Intel dev tries to explain it. Still not making total sense to me. I do think I'm narrowing down where the issue might be from. 
 
-
+# 2/6/2021
+* I need a break from reading code like a book. I am going to try on the first prototype and get a feel for how accurate it is. I know this would be a lot better with the UI colorization, but I just need to work on something else.
+* I'm realizing that I messed up the ordering of the feathers at some point. I'm going to re-flash all of the feathers and update MAC addresses.
+* MAC addresses have been updated and I just tested the whole apparatus again.
+* I *think* that it is functioning really well, but it's just so hard to tell. A couple thoughts:
+    * I need a USB-A to USB-C cable so that I can run the RPi off of a portable battery. I had one until I gave Tessa the other camera and the included cable.
+    * The shirt needs to be TIGHT in order for the feedback to be very noticeable. I noticed the middle actuators (where the shirt is tightest) are really responsive/feel perfect, but on the left and right sides the vibration is much duller due to the shirt being not as tight.
+    * Some potential fixes to this are 
+        * tailor a better fitting shirt
+            * This would need to differ per user so maybe not the best way to go
+        * tailor an adjustable apparatus/shirt/vest piece
+        * Buy other vibration motors that are more powerful.
+ 
