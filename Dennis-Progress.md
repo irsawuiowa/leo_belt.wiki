@@ -293,3 +293,7 @@
     * So I can now paint a pixel some color on a grayscale.. I've tried this countless times, but I think I realize what was happening this entire time and I will try to explain. 
     * Each frame that is being processed by the camera contains some data and metadata associated with that frame. When I color a singular pixel a different color in memory, the metadata of that frame is being changed. There is a lot of frame processing going on in the backend, but it is all very vague up front. In short, the reason these functions never "worked" is due to the order of operations that I was calling things. I believe what was happening is I would try to color a pixel, but then the frame was being processed in the backend and all updated metadata was being scrubbed. So what was happening was I was successfully coloring in some pixels in a range, but some process in the backend would scrub this data before being shown, thus resulting in a regular picture. 
     * From here I would certainly be able to draw borders of all quadrants. I think after this I will go about displaying a number (1-6) over each quadrant to inform the user what the closest pixel is and the intensity of the corresponding feather actuator. 
+
+#2/9/2021
+* Added 8 quadrants with lines
+* Added functionality for buzzers to turn off after program shutdown 
