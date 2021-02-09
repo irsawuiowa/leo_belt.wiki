@@ -297,3 +297,4 @@
 #2/9/2021
 * Added 8 quadrants with lines
 * Added functionality for buzzers to turn off after program shutdown 
+* So I think I have one idea for showing the intensity of each actuator and I'm going to try my best to implement it, but this will likely be the last shebang for this specific GUI. The way I'm doing things is abysmal and I'm honestly ashamed of the code, but this is a prototype after all so oh well.. Going forward, if any more GUI elements are to be added I honestly suggest the GUI be started from a clean slate using OpenCV. It's a lot more convenient and offers more functionality than the Imgui library and I wish I would have found it sooner.
