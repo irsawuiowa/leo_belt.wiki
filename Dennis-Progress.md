@@ -294,7 +294,7 @@
     * Each frame that is being processed by the camera contains some data and metadata associated with that frame. When I color a singular pixel a different color in memory, the metadata of that frame is being changed. There is a lot of frame processing going on in the backend, but it is all very vague up front. In short, the reason these functions never "worked" is due to the order of operations that I was calling things. I believe what was happening is I would try to color a pixel, but then the frame was being processed in the backend and all updated metadata was being scrubbed. So what was happening was I was successfully coloring in some pixels in a range, but some process in the backend would scrub this data before being shown, thus resulting in a regular picture. 
     * From here I would certainly be able to draw borders of all quadrants. I think after this I will go about displaying a number (1-6) over each quadrant to inform the user what the closest pixel is and the intensity of the corresponding feather actuator. 
 
-#2/9/2021
+# 2/9/2021
 * Added 8 quadrants with lines
 * Added functionality for buzzers to turn off after program shutdown 
 * So I think I have one idea for showing the intensity of each actuator and I'm going to try my best to implement it, but this will likely be the last shebang for this specific GUI. The way I'm doing things is abysmal and I'm honestly ashamed of the code, but this is a prototype after all so oh well.. Going forward, if any more GUI elements are to be added I honestly suggest the GUI be started from a clean slate using OpenCV. It's a lot more convenient and offers more functionality than the Imgui library and I wish I would have found it sooner.
