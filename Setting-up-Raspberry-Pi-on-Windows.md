@@ -60,7 +60,7 @@
 
          ssh pi@raspberrypi
 
-> * This will allow you to find the raspberry pi on your network without knowing its internal ip address
+   * This will allow you to find the raspberry pi on your network without knowing its internal ip address
 * Enter the default password **raspberry**
 > * Sometimes it will ask if you are sure you want to connect. Be sure that this raspberry pi is the only pi on your network, then type *yes*.
 
