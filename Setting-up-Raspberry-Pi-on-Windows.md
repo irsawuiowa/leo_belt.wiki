@@ -65,15 +65,15 @@
 
 ## 8. Get the latest updates
 
-> Make sure you're at the Pi command line: 
-
+> Make sure you're at the Pi terminal: 
+`hello`
         sudo apt-get update -y
         sudo apt-get upgrade -y
         sudo apt dist-upgrade -y
 
 ## 9. Enable VNC
 
-> Make sure you're at the Pi command line:
+> Make sure you're at the Pi terminal:
 
         sudo raspi-config
 
