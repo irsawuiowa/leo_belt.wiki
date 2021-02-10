@@ -145,6 +145,7 @@
 > * Fixed eye tracking code (new huge bug showed up with delays)
 > * Modified a ton of the original eye tracking code that was not programmed correctly for our configuration
 > * Planning on going into the eye tracking lab tomorrow to test out code (only have 6 working feathers)
+> * Refined and added more components to raspberry pi documentation named "Setting up Raspberry Pi on Windows"
 
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
