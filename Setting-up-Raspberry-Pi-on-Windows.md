@@ -114,7 +114,7 @@
 
 * Run VNC Viewer
 * Type **raspberrypi** into the **Connect** address bar
-* Enter **pi** as the username and your custom password as the password
+* Enter **pi** as the username and your **custom password** as the password
 
 * You should be now have access to the Pi via VNC!
 
