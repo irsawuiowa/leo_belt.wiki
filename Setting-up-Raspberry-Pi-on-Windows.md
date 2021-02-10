@@ -55,7 +55,8 @@
 
 ## 7. Login remote over Wi-Fi
 
-> Your computer should be connected to the same Wi-Fi that you specified in the Wi-Fi configuration file located on the MicroSD card
+> Your computer should be connected to the same Wi-Fi that you specified in the Wi-Fi configuration file located on the MicroSD card (same band as well)
+* Type 
 
 
 ## 8. Get the latest updates
