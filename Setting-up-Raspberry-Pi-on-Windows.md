@@ -119,6 +119,8 @@
 * You should be now have access to the Pi via VNC!
 
 # Setting up Intel-Realsense on the Raspberry Pi via VNC
+> Note... this documentation uses *nano* editor for certain processes instead of *vi*. This is because nano is a bit easier to describe. However, if you are more comfortable with the other, it will not change any outcome.
+
 * Start by updating, upgrading, and installing dependencies and tools
 
         sudo apt-get update && sudo apt-get dist-upgrade
@@ -126,9 +128,15 @@
 * Expand the filesystem by selecting the *Advanced Options* menu entry, and select yes to rebooting:
 
         sudo raspi-config
-* Increase swap to 2GB by changing the file below to *CONF_SWAPSIZE=2048*:
+* Increase swap to 2GB by changing the file below from having *CONF_SWAPSIZE=100* to *CONF_SWAPSIZE=2048*:
 
-        sudo vi /etc/dphys-swapfile
+        sudo nano /etc/dphys-swapfile
+
+   * Navigate using the arrow keys down the file until you find *CONF_SWAPSIZE=100*
+   * Change *100* to *2048*
+   * Confirm the changes by pressing **Ctrl + O** and pressing **enter** 
+   * Press **Ctrl + X** to exit the viewer (use this method whenever changing variables in the future of this documentation)
+
 * Apply the change:
 
         sudo /etc/init.d/dphys-swapfile restart swapon -s
@@ -143,9 +151,15 @@
         sudo su
         udevadm control --reload-rules && udevadm trigger
         exit
+
+* Open the *bashrc* file
+        
+        sudo nano ./bashrc
+
 * Modify the path by adding the following line to the *.bashrc* file:
 
         export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+
 * Apply the change:
 
         source ~/.bashrc
