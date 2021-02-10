@@ -42,7 +42,6 @@
             }
 
     * Save the file as an **All Files** type (Not a .txt file)
-> It is advised to use a non 5gHz Wi-Fi network
 
 ## 5. Eject the MicroSD card
 * Right-click on **Boot** and select the **Eject** option
