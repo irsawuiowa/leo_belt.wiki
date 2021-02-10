@@ -131,6 +131,14 @@
 > * Starting researching how to apply two cameras on to the pi for a wider FOV
 > * Waiting until I am back until Iowa City for results on eye tracker success
 
+## 2/8/2021
+> * Immensely researched combining two camera streams to provide a wider FOV
+> * Began rewriting documentation for setting up raspberry pi 
+
+## 2/10/2021
+> * Fixed eye tracking code (new huge bug showed up with delays)
+> * Modified a ton of the original eye tracking code that was not programmed correctly for our configuration
+> * Planning on going into the eye tracking lab tomorrow to test out code (only have 6 working feathers)
 
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
