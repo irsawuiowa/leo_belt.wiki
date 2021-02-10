@@ -57,6 +57,7 @@
 > Your computer should be connected to the same Wi-Fi that you specified in the Wi-Fi configuration file located on the MicroSD card (same band as well)
 * Open the command prompt (Type *cmd* into the windows search bar)
 * Type the following command into the command prompt: 
+
          ssh pi@raspberrypi
 
 > * This will allow you to find the raspberry pi on your network without knowing its internal ip address
