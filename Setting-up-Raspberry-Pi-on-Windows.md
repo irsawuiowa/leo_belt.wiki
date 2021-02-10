@@ -7,11 +7,11 @@
 
 # Installing Raspbian and Connecting via VNC 
 ## 1. Downloading Raspbian Buster with desktop
-* Go to this website: https://www.raspberrypi.org/software/operating-systems/
+* Go to the [Raspbian webpage](https://www.raspberrypi.org/software/operating-systems/)
 * Download the option labeled "Raspberry Pi OS with desktop and recommended software"
 
 ## 2. Burn the Raspbian image to the SD card
-* Download Etcher from here: https://www.balena.io/etcher/
+* Download [balenaEtcher](https://www.balena.io/etcher/)
 * Run the installer and start the program
 * Plug the MicroSD card into your computer
 * Once Etcher is running
@@ -107,14 +107,14 @@
 
 ## 11. Install VNC Viewer on your PC
 
-* Go to [VNC Viewer] (https://www.realvnc.com/en/connect/download/viewer/)
+* Go to [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/)
 * Run the installer
 
 ## 12. Connect over VNC
 
 * Run VNC Viewer
-* Type **mypi.local** into the **Connect** address bar
-* Enter **pi** as the username and **raspberry** as the password
+* Type **raspberrypi** into the **Connect** address bar
+* Enter **pi** as the username and your custom password as the password
 
 * You should be now have access to the Pi via VNC!
 
