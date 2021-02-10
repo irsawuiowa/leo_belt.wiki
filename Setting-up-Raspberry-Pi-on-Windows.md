@@ -61,6 +61,7 @@
          ssh pi@raspberrypi
 
    * This will allow you to find the raspberry pi on your network without knowing its internal ip address
+
 * Enter the default password **raspberry**
 > * Sometimes it will ask if you are sure you want to connect. Be sure that this raspberry pi is the only pi on your network, then type *yes*.
 
@@ -74,8 +75,7 @@
         sudo apt-get upgrade -y
         sudo apt dist-upgrade -y
 
-## 9. Enable VNC
-
+## 9. Enable VNC and 
 > Make sure you're at the Pi terminal:
 
         sudo raspi-config
@@ -85,9 +85,17 @@
 * For the prompt to enable VNC, select **Yes (Y)**
 * For the confirmation, select **Ok**
 
+## 10 Change default password (security complications)
+> You should still be in the raspi-config menu
+* Select **System Settings**
+* Select **Password** and press **Ok**
+   * You will be brought back to the command line prompting you to change your password. Choose something secure that you will remember
+   * This is done to prevent unauthorized personnel from easily logging into your pi and maliciously changing settings
+* After password change is successful, press **Ok**
+
 ## 10. Change the default screen resolution
 
-> You should still be in the raspi-config 
+> You should still be in the raspi-config menu
 
 * Select **Advanced Options**
 * Select **Resolution**
@@ -99,7 +107,7 @@
 
 ## 11. Install VNC Viewer on your PC
 
-* Go to https://www.realvnc.com/en/connect/download/viewer/
+* Go to [VNC Viewer] (https://www.realvnc.com/en/connect/download/viewer/)
 * Run the installer
 
 ## 12. Connect over VNC
