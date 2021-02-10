@@ -120,6 +120,7 @@
 
 ## 1/22/2021
 > * Got Tessa up to speed on the project and brainstormed ideas for future additions to the prototype
+> * Explained to Tessa the scope of the entire project and walked her through everything that was completed to this day so she had a sufficient knowledge base to hop in the project
 > * Tessa will be in charge of creating the host computer box as well as creating a power switch for the host
 >  > * Worried about safe shutdown process of the pi 
 
@@ -129,11 +130,16 @@
 
 ## 2/2/2021
 > * Starting researching how to apply two cameras on to the pi for a wider FOV
+> > * We can do one of two things:
+> > > * Two pipelines (each camera transmit data asynchronously, we will need to redefine quadrants so the cameras load balance each other)
+> > > * Image stitching of both cameras into one image (CPU intense, probably not the most efficient option)
 > * Waiting until I am back until Iowa City for results on eye tracker success
+
 
 ## 2/8/2021
 > * Immensely researched combining two camera streams to provide a wider FOV
 > * Began rewriting documentation for setting up raspberry pi 
+> > * Adding Mac instructions in addition to windows 
 
 ## 2/10/2021
 > * Fixed eye tracking code (new huge bug showed up with delays)
