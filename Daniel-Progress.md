@@ -147,6 +147,17 @@
 > * Planning on going into the eye tracking lab tomorrow to test out code (only have 6 working feathers)
 > * Refined and added more components to raspberry pi documentation named "Setting up Raspberry Pi on Windows"
 
+#2/11/2021
+> * Went into eye tracker laboratory to test code 
+> * Code is very unpredictable on lab computer (both mine and code already on it)
+> * For now, I just have shapes appearing on the screen from my code, but no connectivity yet to master feather thru COM port
+> * Left for the day getting the following done
+> > * Updated drivers on machine
+> > * Added USB to UART bridge for ESP32 Feather
+> > * Got prototyped code to run, but no feather buzzing yet 
+> > > * I believe this is a problem with the legacy driver that I need to use since computer is windows 7. 
+> > > * One possible solution is to bring laptop in and run it on TV with eye tracker to see if it works, then possible OS upgrade if that is the limiting factor?? Not sure for now, but just some thoughts based on what I was dealing with.
+
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
 > * Got realsense viewer to load on pi
