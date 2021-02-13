@@ -163,6 +163,15 @@
 > * Bug is fixed, will update documentation as well as CMakeLists.txt file soon
 > * Reached 20 hour limit and then some, going to wait until Monday to attempt to get eye tracking code to work. 
 
+## WEEKLY MILESTONE UPDATE
+> * Researched image stitching methods for two camera setup (not a likely solution) 
+> * Came to conclusion of making multicamera setup with two, independent, asynchronous streams
+> * Went into eye tracking laboratory to test out my eye tracker code, did not perform 100%. 
+> > * Mostly reason being that the machine is a legacy OS and did not have any drivers or software that I need
+> * Updated necessary drivers on eye tracking computer 2 (not the eyelink computer, the one with the visuals).
+> * Going in on Monday to test progress
+
+
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
 > * Got realsense viewer to load on pi
