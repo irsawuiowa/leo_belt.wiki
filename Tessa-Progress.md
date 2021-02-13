@@ -102,4 +102,13 @@
      * How should the camera settings be configured? How do you get the camera view to show up in RealSense Viewer?
           * jk I figured it out... 2D vs 3D rendering
 
+# 2/8-2/10/2021
+* Senior design project proposal updates
+* Update meeting w/ Dennis, tried to figure out why librealsense2 errors were popping up when running the leo-belt file
 
+#2/12/2021
+* Troubleshooting librealsense2.so.2.39 error with Danny
+     * Took a frustratingly long time, but finally resolved by editing CMake file
+
+#2/13/2021
+* 
