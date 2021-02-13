@@ -147,7 +147,7 @@
 > * Planning on going into the eye tracking lab tomorrow to test out code (only have 6 working feathers)
 > * Refined and added more components to raspberry pi documentation named "Setting up Raspberry Pi on Windows"
 
-# 2/11/2021
+## 2/11/2021
 > * Went into eye tracker laboratory to test code 
 > * Code is very unpredictable on lab computer (both mine and code already on it)
 > * For now, I just have shapes appearing on the screen from my code, but no connectivity yet to master feather thru COM port
@@ -158,7 +158,7 @@
 > > > * I believe this is a problem with the legacy driver that I need to use since computer is windows 7. 
 > > > * One possible solution is to bring laptop in and run it on TV with eye tracker to see if it works, then possible OS upgrade if that is the limiting factor?? Not sure for now, but just some thoughts based on what I was dealing with.
 
-# 2/12/2021 
+## 2/12/2021 
 > * Helped Tessa get through a major bug in our documentation process. The CMakeLists.txt file that we used was only supporting one version of the realsense2 SDK and did not work on updated versions. 
 > * Bug is fixed, will update documentation as well as CMakeLists.txt file soon
 > * Reached 20 hour limit and then some, going to wait until Monday to attempt to get eye tracking code to work. 
