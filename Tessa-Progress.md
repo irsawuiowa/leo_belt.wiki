@@ -106,9 +106,15 @@
 * Senior design project proposal updates
 * Update meeting w/ Dennis, tried to figure out why librealsense2 errors were popping up when running the leo-belt file
 
-#2/12/2021
+# 2/12/2021
 * Troubleshooting librealsense2.so.2.39 error with Danny
      * Took a frustratingly long time, but finally resolved by editing CMake file
 
-#2/13/2021
-* 
+# 2/13/2021
+* Looked into GUI creation, imgui vs qt, decided on imgui since it should already be installed
+     * Continuous issues with the imgui.h library, keep getting an error 'imgui.h: no such file or directory'
+          * Tried copying/pasting the leo-belt project into a new folder to utilize the cmake file that works but this was unsuccessful. Frustrated with these issues that never seem to end getting this thing set up
+
+# 2/14/2021
+* The imgui.h library issue continues...
+
