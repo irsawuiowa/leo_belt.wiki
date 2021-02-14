@@ -119,8 +119,8 @@
 * The imgui.h library issue continues...
      * Possibly resolved???
 * Running ./leo-belt runs the leo-belt project everytime, so copying/pasting the leo-belt directory for the UI gui is confusing bc every time I try to run the "gui" leo-belt file it just runs the original leo-belt app
-     * Fixed this issue by remaking the build files and compiling the new file **BUT** now the issue with the imgui.h library continues __AGAIN__
-     * More frustrating hours wasted on this issue with no resolution at this time... __sigh ...__
+     * Fixed this issue by remaking the build files and compiling the new file **BUT** now the issue with the imgui.h library continues _AGAIN_
+     * More frustrating hours wasted on this issue with no resolution at this time... _sigh ..._
 
 
 
