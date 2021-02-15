@@ -125,7 +125,10 @@
      * /usr/bin/ld: cannot find -lopenfl_glfw_imgui
           * Adding a new export LD_LIBRARY_PATH line to the .bashrc didn't work
           * Re-installing, updating and upgrading libraries did not work
-          * It doesn't look like this file exists on my pi at all, the 'find' command with the filename returns 'no file or directory exists'
+          * It doesn't look like this file exists on my pi at all, I can't find the library file using command window or searching through file directory
+
+# 2/15/2021
+* Continuing to try to fix `/usr/bin/ld: cannot find -lopenfl_glfw_imgui` compile error. Reading through `ld --help` documentation was minorly helpful.
 
 
 
