@@ -121,6 +121,11 @@
 * Running ./leo-belt runs the leo-belt project everytime, so copying/pasting the leo-belt directory for the UI gui is confusing bc every time I try to run the "gui" leo-belt file it just runs the original leo-belt app
      * Fixed this issue by remaking the build files and compiling the new file **BUT** now the issue with the imgui.h library continues _AGAIN_
      * More frustrating hours wasted on this issue with no resolution at this time... _sigh ..._
+* imgui.h library issue fixed I think, but new issue with openfl_glfw_imgui library during compiling
+     * /usr/bin/ld: cannot find -lopenfl_glfw_imgui
+          * Adding a new export LD_LIBRARY_PATH line to the .bashrc didn't work
+          * Re-installing, updating and upgrading libraries did not work
+          * It doesn't look like this file exists on my pi at all, the 'find' command with the filename returns 'no file or directory exists'
 
 
 
