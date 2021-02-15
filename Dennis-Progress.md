@@ -298,3 +298,16 @@
 * Added 8 quadrants with lines
 * Added functionality for buzzers to turn off after program shutdown 
 * So I think I have one idea for showing the intensity of each actuator and I'm going to try my best to implement it, but this will likely be the last shebang for this specific GUI. The way I'm doing things is abysmal and I'm honestly ashamed of the code, but this is a prototype after all so oh well.. Going forward, if any more GUI elements are to be added I honestly suggest the GUI be started from a clean slate using OpenCV. It's a lot more convenient and offers more functionality than the Imgui library and I wish I would have found it sooner.
+
+# 2/11/2021
+* Making progress on the GUI I started Monday that shows the intensity of each actuator
+
+# 2/12/2021
+* Finished the GUI that shows the intensity of each actuator
+
+# Weekly Meeting 2/15/2021
+* Added functionality for all feathers to shut off if the program is no longer running
+* Created the GUI to show vibration intensity for each actuator/feather
+* OpenCV
+    * Just something to mention. It really depends on what Dr. Russell/Dr. Braun want me to be working on
+* What should I work on?
