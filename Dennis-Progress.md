@@ -314,4 +314,4 @@
     * Make the distance adjustable
     * Mess with general things to try to get the apparatus to work "better"?
         * One thing that I've discovered is the intensity setting 1/6 (or 1/6 the total vibration) is practically nothing. Maybe have the lowest intensity be 1/2 the total vibration and go up increments from there? 
-    * Anything else
+    * Prepare for the first prototype test? Such as figuring out how to record screen for research purposes.
