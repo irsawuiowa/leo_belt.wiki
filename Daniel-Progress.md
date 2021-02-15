@@ -163,6 +163,14 @@
 > * Bug is fixed, will update documentation as well as CMakeLists.txt file soon
 > * Reached 20 hour limit and then some, going to wait until Monday to attempt to get eye tracking code to work. 
 
+## 2/15/2021
+> * Went into eye tracking lab again
+> * I think I have narrowed down the problem to the driver being outdated
+> * If we want this software to function properly on that windows machine, we are going to need to do a OS update. 
+> * The driver is from 2014 and is not relaying serial information to the ESP32 feather correctly
+> > * The reason that I know this is because I had ran echo commands on my PC and on my laptop both to the feather with the new driver and it works properly, however when I ran it with the PC in the lab with Windows 7 and an outdated driver, it does not seem to work.
+> > * It receives serial information, but it is gibberish (I already made sure the baud rates and settings were the same). 
+
 ## WEEKLY MILESTONE UPDATE
 > * Researched image stitching methods for two camera setup (not a likely solution) 
 > * Came to conclusion of making multicamera setup with two, independent, asynchronous streams
