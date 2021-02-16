@@ -87,14 +87,14 @@
      * fixed by `sudo nano /etc/apt/sources.list`, uncomment `deb-src` lines and following command line with `sudo apt-get update`
 * **Adding in queues to indicate when instructions have been completed successfully or not would be very helpful**
 
-# 2/4/2021
+## 2/4/2021
 * Picked up camera from Dennis
 * Emailed Terry and Steve about UI specs -- more discussion on this in Monday's meeting
 
-# 2/6/2021
+## 2/6/2021
 * Edits to project proposal and Gantt chart
 
-# 2/7/2021
+## 2/7/2021
 * Should I have gone through the "Welcome to Raspberry Pi" setup window when I first setup my pi? This window has been there since day 1 but I just today went through it for it to do the language, location and wifi setup as well as software downloads and installation
 * I don't think I cloned the github correctly to my pi... I will need help fixing that probably
 * Camera is set up and RealSense Viewer works
@@ -102,20 +102,20 @@
      * How should the camera settings be configured? How do you get the camera view to show up in RealSense Viewer?
           * jk I figured it out... 2D vs 3D rendering
 
-# 2/8-2/10/2021
+## 2/8-2/10/2021
 * Senior design project proposal updates
 * Update meeting w/ Dennis, tried to figure out why librealsense2 errors were popping up when running the leo-belt file
 
-# 2/12/2021
+## 2/12/2021
 * Troubleshooting librealsense2.so.2.39 error with Danny
      * Took a frustratingly long time, but finally resolved by editing CMake file
 
-# 2/13/2021
+## 2/13/2021
 * Looked into GUI creation, imgui vs qt, decided on imgui since it should already be installed
      * Continuous issues with the imgui.h library, keep getting an error 'imgui.h: no such file or directory'
           * Tried copying/pasting the leo-belt project into a new folder to utilize the cmake file that works but this was unsuccessful. Frustrated with these issues that never seem to end getting this thing set up
 
-# 2/14/2021
+## 2/14/2021
 * The imgui.h library issue continues...
      * Possibly resolved???
 * Running ./leo-belt runs the leo-belt project everytime, so copying/pasting the leo-belt directory for the UI gui is confusing bc every time I try to run the "gui" leo-belt file it just runs the original leo-belt app
@@ -127,10 +127,10 @@
           * Re-installing, updating and upgrading libraries did not work
           * It doesn't look like this file exists on my pi at all, I can't find the library file using command window or searching through file directory
 
-# 2/15/2021
+## 2/15/2021
 * Continuing to try to fix `/usr/bin/ld: cannot find -lopenfl_glfw_imgui` compile error. Reading through `ld --help` documentation was minorly helpful.
 
-# 2/16/2021
+## 2/16/2021
 * **_FINALLY_** got library dependency issues figured out!!
 * Started working on gui, have 8 "slider bar" for the intensity of the feathers but they do not slide independently of one another, if one is moved then they all move
 * 
