@@ -130,5 +130,8 @@
 # 2/15/2021
 * Continuing to try to fix `/usr/bin/ld: cannot find -lopenfl_glfw_imgui` compile error. Reading through `ld --help` documentation was minorly helpful.
 
-
+# 2/16/2021
+* **_FINALLY_** got library dependency issues figured out!!
+* Started working on gui, have 8 "slider bar" for the intensity of the feathers but they do not slide independently of one another, if one is moved then they all move
+* 
 
