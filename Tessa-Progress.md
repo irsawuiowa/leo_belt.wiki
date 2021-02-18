@@ -133,5 +133,8 @@
 ## 2/16/2021
 * **_FINALLY_** got library dependency issues figured out!!
 * Started working on gui, have 8 "slider bar" for the intensity of the feathers but they do not slide independently of one another, if one is moved then they all move
+
+## 2/18/2021
+* Figured out slider bar issue, they all move independently of one another and the slider value is now saved instead of automatically returning to zero
 * 
 
