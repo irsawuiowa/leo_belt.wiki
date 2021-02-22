@@ -315,3 +315,27 @@
     * Mess with general things to try to get the apparatus to work "better"?
         * One thing that I've discovered is the intensity setting 1/6 (or 1/6 the total vibration) is practically nothing. Maybe have the lowest intensity be 1/2 the total vibration and go up increments from there? 
     * Prepare for the first prototype test? Such as figuring out how to record screen for research purposes.
+
+# 2/16/2021
+* Worked on having the minimum/maximum distance adjustable
+
+# 2/17/2021
+* Yesterday I realized that I should know what intensities work best before I do start changing the scalable distance
+* 1/2 of 255 seems to be a good starting point. I will continue research on this to get the best fit
+
+# 2/18/2021
+* Back at working on the scalable distance
+* I will be able to add a sliding bar for the user to adjust this on their own
+
+# 2/19/2021
+* Continued work on the scalable distnaced
+* Looked into recording software for when we do our trials
+    * Kazam seems to be our best option
+
+# Weekly Meeting 2/22/2021
+* Started work on a scalable minimum/maximum distance
+    * I will try to use a sliding bar for the user to adjust this distance
+* Started testing what the minimum intensity for the actuators should be
+    * 1/2 of 255 is much better than starting at 1/6, but I'm going to play around with it more
+* Looked into screen recording software for when we meet
+    * We can use Kazam to record our tests/sessions and save each test as a video file
