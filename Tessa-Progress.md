@@ -139,6 +139,9 @@
 
 ## 2/21/2020
 * Status indicator for active/inactive of each actuator added
+     * Buttons do not work independently of each other similar to my slider issue previously
 * Working on the positioning of items on the screen
      * Errors trying to use a table...
 
+## 2/22/2021
+* Working on adjusting positioning of items on screen for easier visibility
