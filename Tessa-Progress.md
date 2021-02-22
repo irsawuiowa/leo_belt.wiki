@@ -136,5 +136,8 @@
 
 ## 2/18/2021
 * Figured out slider bar issue, they all move independently of one another and the slider value is now saved instead of automatically returning to zero
-* 
+
+## 2/21/2020
+* Status indicator for active/inactive of each actuator added
+* Working on the positioning of items on the screen
 
