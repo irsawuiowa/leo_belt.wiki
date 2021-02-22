@@ -140,4 +140,5 @@
 ## 2/21/2020
 * Status indicator for active/inactive of each actuator added
 * Working on the positioning of items on the screen
+     * Errors trying to use a table...
 
