@@ -150,4 +150,4 @@
 * Trying to add new "window" page to have different screens for testing the system and a "home" screen for the current status of the system
 
 ## 3/1/2020
-*
+* New window appears!!
