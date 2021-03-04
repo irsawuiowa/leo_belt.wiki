@@ -27,16 +27,38 @@
 
 ## 3. Flash `findMacAddress` to Each Slave Feather
 * Find `findMacAddress` file in the repository
-     * save the `findMacAddress` file in the 'Arduino' folder
+     * save the `findMacAddress` file in the 'Arduino' folder on your PC
 * Open Device Manager on your Windows computer and select 'Ports (COM & LPT)' to verify which port belongs to the USB to UART bridge
 * In Arduino IDE, Tools --> Port: Select corresponding port from the previous step
 * Open the file and click the Arrow button to upload. This may take some time.
      * When this step is finished you will see a "Done uploading." message with red text displaying "Leaving... " below it. This is okay.
 * In Arduino IDE, click the "Serial Monitor" magnifying glass in the upper right-hand corner
      * Record the MAC address for the current feather in a text editor, notepad, etc
-* Switch which feather is connected to your PC, keeping track of which feather belongs to which MAC address, and repeat Step 3 for _all but one feather_ starting at "Open Device Manager..." as the COM# may change with each feather
+     * Close the Serial Monitor window. _DO NOT CLOSE THE ARDUINO IDE._
 
-## 4. 
+
+## 4. Flash `ESP_NOW_Slave.ino` to Each Slave Feather
+* Find `ESP_NOW_Slave.ino` file in the repository
+     * save this file in the 'Arduino' folder on your PC
+* Open Device Manager on your Windows computer and select 'Ports (COM & LPT)' to verify which port belongs to the USB to UART bridge
+* In Arduino IDE, Tools --> Port: Select corresponding port from the previous step
+* Tools --> Board: Arduino Uno --> ESP32 Arduino: Select AdaFruit ESP32 Feather
+* Click the Arrow button to upload
+     * When this step is finished you will see a "Done uploading." message with red text displaying "Leaving... " below it. This is okay.
+
+
+* Switch which feather is connected to your PC, keeping track of which feather belongs to which MAC address, and **repeat Step 3 for _all but one feather_ starting at "Open Device Manager..." as the COM# may change with each feather and Step 4**
+
+## 5. Flash Master Feather
+* Connect last Adafruit Feather into the USB port of Windows machine via the micro-USB cable
+* Open Device Manager on your Windows computer and select 'Ports (COM & LPT)' to verify which port belongs to the USB to UART bridge
+* In Arduino IDE, Tools --> Port: Select corresponding port from the previous step
+* Open `ESP_NOW_Master_with_Serial` from the repository
+* Tools --> Board: Arduino Uno --> ESP32 Arduino: Select AdaFruit ESP32 Feather
+* Using the recorded MAC addresses from before, replace the hexadecimal values at the top of the code in this file with your feather addresses
+* File --> Save
+* Click the Arrow button to upload
+     * When this step is finished you will see a "Done uploading." message with red text displaying "Leaving... " below it. This is okay.
 
 
 
