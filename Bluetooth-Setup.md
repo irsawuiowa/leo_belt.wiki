@@ -47,7 +47,7 @@
      * When this step is finished you will see a "Done uploading." message with red text displaying "Leaving... " below it. This is okay.
 
 
-* Switch which feather is connected to your PC, keeping track of which feather belongs to which MAC address, and **repeat Step 3 for _all but one feather_ starting at "Open Device Manager..." as the COM# may change with each feather and Step 4**
+* Switch which feather is connected to your PC, keeping track of which feather belongs to which MAC address, and **repeat Step 3 for _all but one feather_ starting at "Open Device Manager..." as the COM# may change with each feather and Step 4 starting at "Open Device Manager... "**
 
 ## 5. Flash Master Feather
 * Connect last Adafruit Feather into the USB port of Windows machine via the micro-USB cable
