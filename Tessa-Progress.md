@@ -154,4 +154,15 @@
 
 ## 3/3/2021
 * Bluetooth documentation rewrite
-* Set up Bluetooth feathers, currently not working though
+* Set up Bluetooth feathers, currently not working
+
+## 3/5/2021
+* Obtained additional feathers from Dennis
+     * Need to solder the actuators to the feathers... I do not have solder or a soldering iron
+
+## 3/7/2021
+* Updated the style of the gui to a "light" color theme
+* Fixed active/inactive buttons to display as green or red
+* Updated the layout of the gui such that there is a collapsible menu to see the current status of the system, test the system, and adjust the system settings
+     * added system settings tab, still in progress
+*overall I made a lot of good changes today, it was nice to successfully make progress without running into issue after issue
