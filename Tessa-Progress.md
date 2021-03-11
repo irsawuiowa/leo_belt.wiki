@@ -166,3 +166,7 @@
 * Updated the layout of the gui such that there is a collapsible menu to see the current status of the system, test the system, and adjust the system settings
      * added system settings tab, still in progress
 *overall I made a lot of good changes today, it was nice to successfully make progress without running into issue after issue
+* references in case needed later
+     * https://magnum.graphics/showcase/imgui/
+     * https://github.com/ocornut/imgui/issues/2144
+     * https://ruurdsdevlog.wordpress.com/2020/03/07/c-desktop-application-with-dear-imgui/
