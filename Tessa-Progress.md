@@ -1,5 +1,3 @@
-# Tessa!!
-
 ## 11/18/2020
 * Worked with Danny
     * Discussed game plan for Bluetooth
@@ -170,3 +168,25 @@
      * https://magnum.graphics/showcase/imgui/
      * https://github.com/ocornut/imgui/issues/2144
      * https://ruurdsdevlog.wordpress.com/2020/03/07/c-desktop-application-with-dear-imgui/
+
+## 3/10/2021
+* tried reflashing arduino code to feathers and rerunning leo-belt, still no luck
+
+## 3/12/2021
+* senior design presentation slides
+
+## 3/14/2021
+* reflashed Bluetooth code to all feathers
+     * the master can communicate with the slaves when the master is still connected to laptop and a hard signal is sent
+     * the master can communicate with the slaves serially when the master is still connected to laptop and a serial monitor signal is sent
+     * the master does not communicate with the slaves serially when connected to the pi and leo-belt is running
+* the issue then is either the serial communication on the pi or the leo-belt code
+
+## 3/15/2021
+* senior design presentation practice
+* Dennis sent me new code to try out to continue troubleshooting Bluetooth issue
+
+## 3/16/2021
+* new code from Dennis did not yield any results... 
+     * attempted to monitor the Serial print and write statements from the Arduino code on the feathers via the command terminal on the pi
+     * using a new version of the leo-belt code with these print/write statements did not turn out to do anything as of now
