@@ -179,6 +179,8 @@
 > * Updated necessary drivers on eye tracking computer 2 (not the eyelink computer, the one with the visuals).
 > * Going in on Monday to test progress
 
+## 3/16/2021
+> * Updated eye tracker code to include all 8 feathers instead of the ones I had at the time
 
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
