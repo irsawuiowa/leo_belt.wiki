@@ -181,6 +181,8 @@
 
 ## 3/16/2021
 > * Updated eye tracker code to include all 8 feathers instead of the ones I had at the time
+## 3/21/2021
+> * Made MacOS guide for configuring the raspberry pi (very similar to the windows, just a few updates)
 
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
