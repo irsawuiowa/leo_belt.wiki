@@ -184,6 +184,12 @@
 ## 3/21/2021
 > * Made MacOS guide for configuring the raspberry pi (very similar to the windows, just a few minor changes)
 
+## 4/16/2021
+> * Sorry, have been neglecting the thread for a while
+> * In the last week, I have performed
+> > * Full backup of raspberry pi system... will continue to do differential backups as we go and add on more
+> > * Configured nano router for when we test the device (need smooth video instead of relying on eduroam)
+
 ## PROGRESS TO DATE:
 > * Configured Raspberry Pi
 > * Got realsense viewer to load on pi
